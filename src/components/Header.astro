@@ -2,19 +2,19 @@
 const current = Astro.url.pathname;
 
 const navItems = [
-  { label: 'Home', href: '/' },
-  { label: 'Blog', href: '/blog' },
-  { label: 'About', href: '/about' },
-  { label: 'Contact', href: '/contact' }
+  { label: '首页', en: 'Home', href: '/' },
+  { label: '技术博客', en: 'Blog', href: '/blog' },
+  { label: '关于我们', en: 'About', href: '/about' },
+  { label: '联系我们', en: 'Contact', href: '/contact' }
 ];
 
 const products = [
-  { label: 'Carbon Fiber Tow', href: '/products#filament' },
-  { label: 'Carbon Fiber Yarn', href: '/products#filament' },
-  { label: 'Carbon filament', href: '/products#filament' },
-  { label: 'Milled Carbon Fiber', href: '/products#powder' },
-  { label: 'Chopped Carbon Fiber Tow', href: '/products#chopped' },
-  { label: 'Carbon Fiber Fabric', href: '/products#fabric' }
+  { label: '碳纤维丝', en: 'Carbon Fiber Tow', href: '/products#filament' },
+  { label: '碳纤维纱', en: 'Carbon Fiber Yarn', href: '/products#filament' },
+  { label: '碳纤维原丝', en: 'Carbon filament', href: '/products#filament' },
+  { label: '碳纤维粉', en: 'Milled Carbon Fiber', href: '/products#powder' },
+  { label: '短切碳纤维', en: 'Chopped Carbon Fiber Tow', href: '/products#chopped' },
+  { label: '碳纤维布', en: 'Carbon Fiber Fabric', href: '/products#fabric' }
 ];
 ---
 <header>
@@ -29,11 +29,11 @@ const products = [
     <div class="header-right">
       <!-- 右上角：产品列表（小字） -->
       <div class="product-list">
-        <a href="/products" class="product-main">Products / 产品</a>
+        <a href="/products" class="product-main">产品 <span class="pm-en">Products</span></a>
         <span class="divider">|</span>
         {products.map((item, index) => (
           <>
-            <a href={item.href} class="product-item">{item.label}</a>
+            <a href={item.href} class="product-item"><span class="pi-cn">{item.label}</span><span class="pi-en">{item.en}</span></a>
             {index < products.length - 1 && <span class="divider">·</span>}
           </>
         ))}
@@ -46,13 +46,14 @@ const products = [
             {navItems.map(item => (
               <li>
                 <a href={item.href} class={`nav-link ${current === item.href ? 'nav-active' : ''}`}>
-                  {item.label}
+                  <span class="nav-cn">{item.label}</span>
+                  <span class="nav-en">{item.en}</span>
                 </a>
               </li>
             ))}
           </ul>
         </nav>
-        <a href="/contact" class="btn-nav">Get Quote</a>
+        <a href="/contact" class="btn-nav"><span class="bq-cn">获取报价</span><span class="bq-en">Get Quote</span></a>
       </div>
     </div>
   </div>
@@ -238,4 +239,16 @@ const products = [
       gap: 12px;
     }
   }
+
+  /* ===== 中英混搭：上中文大字 + 下小英文 ===== */
+  .nav-link { display: flex; flex-direction: column; align-items: center; line-height: 1.15; gap: 1px; }
+  .nav-cn { font-size: 0.9rem; font-weight: 600; }
+  .nav-en { font-size: 0.6rem; font-weight: 400; opacity: 0.75; letter-spacing: 0.3px; }
+  .product-main .pm-en { font-size: 0.6rem; opacity: 0.8; font-weight: 400; }
+  .product-item { display: flex; flex-direction: column; align-items: center; line-height: 1.15; gap: 1px; }
+  .pi-cn { font-size: 0.68rem; font-weight: 600; color: #e2e8f0; }
+  .pi-en { font-size: 0.55rem; opacity: 0.7; }
+  .btn-nav { display: flex; flex-direction: column; align-items: center; line-height: 1.15; gap: 1px; padding: 5px 16px; }
+  .bq-cn { font-size: 0.85rem; font-weight: 600; }
+  .bq-en { font-size: 0.6rem; opacity: 0.85; font-weight: 400; }
 </style>
