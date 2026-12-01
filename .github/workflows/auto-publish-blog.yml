@@ -47,5 +47,17 @@ jobs:
         git diff --staged --quiet || (git commit -m "Auto-publish: $(date +%Y-%m-%d) blog article" && git push)
     
     - name: Trigger Vercel Deploy
+      env:
+        HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
       run: |
-        curl -X POST "${{ secrets.VERCEL_DEPLOY_HOOK }}" || echo "Deploy hook not configured"
+        if [ -z "$HOOK" ]; then
+          echo "::warning::VERCEL_DEPLOY_HOOK not set - GitHub changes will NOT go live"
+          exit 0
+        fi
+        code=$(curl -sS -o /tmp/deploy_resp.txt -w "%{http_code}" -X POST "$HOOK")
+        echo "Deploy Hook HTTP $code"
+        cat /tmp/deploy_resp.txt
+        if [ "$code" -lt 200 ] || [ "$code" -ge 300 ]; then
+          echo "::error::Vercel Deploy Hook failed (HTTP $code)"
+          exit 1
+        fi
