@@ -21,6 +21,10 @@ export async function getStaticPaths() {
 
 const { post } = Astro.props;
 const { Content } = post;
+const _t = String(post.frontmatter.title || '');
+const _i = _t.indexOf('|');
+const titleCn = (_i < 0 ? _t : _t.slice(0, _i)).trim();
+const titleEn = _i < 0 ? '' : _t.slice(_i + 1).trim();
 ---
 
 <Layout
@@ -44,7 +48,8 @@ const { Content } = post;
     <!-- 文章头部 -->
     <header style="margin-bottom: 48px; border-bottom: 1px solid var(--border); padding-bottom: 24px;">
       <h1 style="font-size: clamp(1.5rem, 4vw, 2.2rem); font-weight: 800; color: var(--primary); margin-bottom: 16px;">
-        {post.frontmatter.title}
+        {titleCn}
+        {titleEn && <span style="display:block; font-size: 0.45em; font-weight: 500; opacity: 0.7; letter-spacing: 0.5px; margin-top: 8px;">{titleEn}</span>}
       </h1>
       
       <div style="display: flex; gap: 16px; flex-wrap: wrap; color: var(--text-light); font-size: 0.9rem;">
