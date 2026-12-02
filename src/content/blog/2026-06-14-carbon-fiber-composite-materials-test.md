@@ -1,4 +1,5 @@
 ---
+category: "carbon-fiber-composites"
 slug: carbon-fiber-composite-materials-test
 title: "碳纤维复合材料性能测试与评估"
 date: "2026-06-14"
