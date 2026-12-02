@@ -1,4 +1,5 @@
 ---
+category: "carbon-fiber-composites"
 slug: nickel-plated-carbon-emi-shielding
 title: 镀镍碳纤维EMI屏蔽效能测试报告
 date: 2026-05-25
