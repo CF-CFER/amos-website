@@ -2,7 +2,7 @@
 title: "复合材料供应商坦白局：碳纤维复合材料在无人机和汽车上怎么用？"
 description: "碳纤维复合材料比强度高、可设计性强，是无人机机身、汽车结构件轻量化的核心材料。 本文由碳烯技术整理，面向采购和研发工程师，包含应用场景、选型建议、常见问题FAQ及采购参考，帮助您快速决策。"
 pubDate: 2026-10-07
-category: "carbon-fiber"
+category: "carbon-fiber-composites"
 keywords: ["复合材料供应", "商坦白局", "碳纤维复合材", "料在无人机和", "汽车上怎么用"]
 author: "Amos Composites"
 image: "/og-image.jpg"
