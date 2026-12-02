@@ -2,7 +2,7 @@
 title: "案例复盘：复合材料如何帮客户解决实际问题"
 description: "案例复盘：复合材料如何帮客户解决实际问题 碳纤维复合材料在无人机和汽车上怎么用？ 碳纤维复合材料比强度高、可设计性强，是无人机机身、汽车结构件轻量化的核心材料。 一、复合材料是什么？复合材料是碳烯技术的核心产品之一。作为专业的碳纤维材料供"
 pubDate: 2026-11-10
-category: "carbon-fiber"
+category: "carbon-fiber-composites"
 keywords: ["案例复盘", "复合材料如何", "帮客户解决实", "际问题"]
 author: "Amos Composites"
 image: "/og-image.jpg"
