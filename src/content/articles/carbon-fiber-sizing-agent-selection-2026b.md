@@ -2,7 +2,7 @@
 title: "碳纤维上浆剂怎么选（进阶篇）｜环氧型尼龙型适配树脂对照2026 | Carbon Fiber Sizing Agent Selection: Resin Compatibility Guide"
 description: "碳纤维上浆剂怎么选 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持 1kg 试样、MSDS/RoHS 2.0/REACH/COA。"
 pubDate: 2026-12-01
-category: "sized-carbon-fiber"
+category: "plastic-modified-carbon"
 keywords: ["碳纤维上浆剂", "上浆剂类型", "环氧上浆", "carbon fiber sizing agent"]
 tags: ["碳纤维上浆剂", "上浆剂类型", "环氧上浆", "carbon fiber sizing agent"]
 author: "Amos Composites / 碳烯技术"
