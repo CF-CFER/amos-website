@@ -2,7 +2,7 @@
 title: "采购镀镍碳纤维前必看：镀镍碳纤维的电磁屏蔽效果怎么样？"
 description: "镀镍碳纤维兼具碳纤维轻质高强和镍层导电导磁特性，电磁屏蔽效能优于普通碳纤维，适合5G、军工、电子设备。 本文由碳烯技术整理，面向采购和研发工程师，包含应用场景、选型建议、常见问题FAQ及采购参考，帮助您快速决策。"
 pubDate: 2026-10-14
-category: "carbon-fiber"
+category: "carbon-fiber-composites"
 keywords: ["采购镀镍碳纤", "维前必看", "镀镍碳纤维的", "电磁屏蔽效果", "怎么样"]
 author: "Amos Composites"
 image: "/og-image.jpg"
