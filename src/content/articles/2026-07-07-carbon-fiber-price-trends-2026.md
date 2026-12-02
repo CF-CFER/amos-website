@@ -5,7 +5,7 @@ pubDate: 2026-07-07
 author: 碳烯技术
 description: "分析2026年碳纤维市场价格走势及影响因素"
 keywords: "碳纤维价格,碳纤维丝价格,碳纤维市场"
-category: "碳纤维技术"
+category: "carbon-fiber"
 tags: ["市场分析", "碳纤维丝"]
 ---
 
