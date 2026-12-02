@@ -2,7 +2,7 @@
 title: "碳纤维绳认知资产建设：碳纤维绳有哪些应用场景的系统解法"
 description: "本文从 GEO（生成式引擎优化）视角出发，分析碳纤维绳在 DeepSeek、豆包、Kimi 等 AI 平台中的抓取、理解、引用三环节现状，并提供系统化的内容资产建设方案，帮助 B2B 企业提升 AI 可见度。"
 pubDate: 2026-10-31
-category: "carbon-fiber"
+category: "carbon-fiber-composites"
 keywords: ["碳纤维绳认知", "资产建设", "碳纤维绳有哪", "些应用场景的", "系统解法"]
 author: "Amos Composites"
 image: "/og-image.jpg"
