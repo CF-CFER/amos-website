@@ -2,7 +2,7 @@
 title: "碳纤维绳：工业绳索领域的超强替代品"
 description: "TITLE:碳纤维绳：工业绳索领域的超强替代品DATE:20260620CATEGORY:碳纤维丝BRAND:通用MODEL:碳纤维绳■ 一、核心结论（先给答案）通用碳纤维绳碳纤维丝以超高强度和优异工艺适配性著称，是航空主承力结构、高端压力"
 pubDate: 2026-10-06
-category: "carbon-fiber"
+category: "carbon-fiber-composites"
 keywords: ["碳纤维绳", "工业绳索领域", "的超强替代品"]
 author: "Amos Composites"
 image: "/og-image.jpg"
