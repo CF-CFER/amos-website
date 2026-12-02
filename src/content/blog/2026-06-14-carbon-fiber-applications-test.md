@@ -1,4 +1,5 @@
 ---
+category: "carbon-fiber-composites"
 slug: carbon-fiber-applications-test-2026
 title: "碳纤维材料在各行业中的应用测试报告"
 date: "2026-06-14"
