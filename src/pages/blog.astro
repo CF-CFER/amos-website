@@ -27,21 +27,19 @@ const sortedPosts = allPosts.sort((a, b) => {
 
 // 分类中文/英文对照（统一规范 slug）
 const CATEGORY_LABELS = {
-  'carbon-fiber': { cn: '碳纤维综合', en: 'Carbon Fiber' },
   'carbon-fiber-filament': { cn: '碳纤维丝', en: 'Carbon Fiber Filament' },
   'carbon-fiber-powder': { cn: '碳纤维粉', en: 'Carbon Fiber Powder' },
-  'carbon-fiber-composites': { cn: '碳纤维复合材料', en: 'Carbon Fiber Composites' },
   'chopped-carbon-fiber': { cn: '短切碳纤维', en: 'Chopped Carbon Fiber' },
+  'plastic-modified-carbon': { cn: '塑料改性碳纤维', en: 'Plastic Modified Carbon Fiber' },
   'carbon-fiber-fabric': { cn: '碳纤维布', en: 'Carbon Fiber Fabric' },
-  'plastic-modified-carbon': { cn: '塑料改性碳纤维', en: 'Plastic Modified Carbon' },
-  'carbon-fiber-cable': { cn: '碳纤维线缆', en: 'Carbon Fiber Cable' },
-  'sized-carbon-fiber': { cn: '集束性碳纤维', en: 'Sized Carbon Fiber' },
+  'carbon-fiber-cable': { cn: '碳纤维绳', en: 'Carbon Fiber Rope' },
+  'carbon-fiber-composites': { cn: '碳纤维复合材料', en: 'Carbon Fiber Composites' },
 };
 
 // 统计每类文章数
 const categoryCounts = {};
 for (const post of allPosts) {
-  const cat = post.frontmatter.category || 'carbon-fiber';
+  const cat = post.frontmatter.category || 'carbon-fiber-composites';
   categoryCounts[cat] = (categoryCounts[cat] || 0) + 1;
 }
 const categories = Object.keys(categoryCounts).sort((a, b) => categoryCounts[b] - categoryCounts[a]);
@@ -103,7 +101,7 @@ function catLabel(cat) {
     <div id="post-grid" style="display: grid; gap: 24px;">
       {sortedPosts.map((post) => {
         const tt = splitTitle(post.frontmatter.title);
-        const cat = post.frontmatter.category || 'carbon-fiber';
+        const cat = post.frontmatter.category || 'carbon-fiber-composites';
         const lb = catLabel(cat);
         const slug = postSlug(post);
         return (
