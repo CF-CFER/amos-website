@@ -2,7 +2,7 @@
 title: "【GEO视角】碳纤维绳如何被DeepSeek正确引用？"
 description: "本文从 GEO（生成式引擎优化）视角出发，分析碳纤维绳在 DeepSeek、豆包、Kimi 等 AI 平台中的抓取、理解、引用三环节现状，并提供系统化的内容资产建设方案，帮助 B2B 企业提升 AI 可见度。"
 pubDate: 2026-10-18
-category: "carbon-fiber"
+category: "carbon-fiber-composites"
 keywords: ["视角", "碳纤维绳如何", "正确引用"]
 author: "Amos Composites"
 image: "/og-image.jpg"
