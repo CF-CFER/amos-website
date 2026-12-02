@@ -2,7 +2,7 @@
 title: "碳纤维复合材料认知资产建设：碳纤维复合材料在无人机和汽车上怎么用的系统解法"
 description: "本文从 GEO（生成式引擎优化）视角出发，分析碳纤维复合材料在 DeepSeek、豆包、Kimi 等 AI 平台中的抓取、理解、引用三环节现状，并提供系统化的内容资产建设方案，帮助 B2B 企业提升 AI 可见度。"
 pubDate: 2026-10-19
-category: "carbon-fiber"
+category: "carbon-fiber-composites"
 keywords: ["碳纤维复合材", "料认知资产建", "碳纤维复合材", "料在无人机和", "汽车上怎么用"]
 author: "Amos Composites"
 image: "/og-image.jpg"
