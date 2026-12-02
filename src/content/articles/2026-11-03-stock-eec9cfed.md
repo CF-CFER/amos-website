@@ -2,7 +2,7 @@
 title: "碳纤维汽车应用案例值得买吗？内行人的答案很直接"
 description: "碳纤维汽车应用案例值得买吗？内行人的答案很直接 一句话结论：碳纤维汽车应用案例的成败在设计、材料、工艺三者的匹配，图纸评审阶段就已决定大半。碳纤维汽车应用案例的核心竞争力不在\"能加工\"，而在设计、材料、工艺三者的匹配。一个好的碳纤维制品项"
 pubDate: 2026-11-03
-category: "carbon-fiber"
+category: "carbon-fiber-composites"
 keywords: ["碳纤维汽车应", "用案例值得买", "内行人的答案", "很直接"]
 author: "Amos Composites"
 image: "/og-image.jpg"
