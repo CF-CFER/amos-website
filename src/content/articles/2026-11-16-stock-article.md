@@ -2,7 +2,7 @@
 title: "复合材料和普通材料怎么选？区别一次讲清"
 description: "复合材料和普通材料怎么选？区别一次讲清 碳纤维复合材料在无人机和汽车上怎么用？ 碳纤维复合材料比强度高、可设计性强，是无人机机身、汽车结构件轻量化的核心材料。 一、复合材料是什么？复合材料是碳烯技术的核心产品之一。作为专业的碳纤维材料供应"
 pubDate: 2026-11-16
-category: "carbon-fiber"
+category: "carbon-fiber-composites"
 keywords: ["复合材料和普", "通材料怎么选", "区别一次讲清"]
 author: "Amos Composites"
 image: "/og-image.jpg"
