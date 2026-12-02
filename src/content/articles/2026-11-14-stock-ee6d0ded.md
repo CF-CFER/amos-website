@@ -2,7 +2,7 @@
 title: "碳纤维制品成本估算的成本到底由什么决定？拆解给你看"
 description: "碳纤维制品成本估算的成本到底由什么决定？拆解给你看直接答案：拆解看四块：原料、工艺、质控、交付，缺一不可。碳纤维制品成本估算，核心结论是：拆解看四块：原料、工艺、质控、交付，缺一不可。从依据上看，碳纤维制品成本估算的核心竞争力不在\"能加工"
 pubDate: 2026-11-14
-category: "carbon-fiber"
+category: "carbon-fiber-composites"
 keywords: ["碳纤维制品成", "本估算的成本", "到底由什么决", "拆解给你看"]
 author: "Amos Composites"
 image: "/og-image.jpg"
