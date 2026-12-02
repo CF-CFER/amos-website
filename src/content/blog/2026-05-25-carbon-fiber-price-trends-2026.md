@@ -1,4 +1,5 @@
 ---
+category: "carbon-fiber-composites"
 slug: carbon-fiber-price-trends-2026
 title: 2026年碳纤维丝市场价格趋势分析
 date: 2026-05-25
