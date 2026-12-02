@@ -5,7 +5,7 @@ pubDate: 2026-07-06
 author: 碳烯技术
 description: "详解碳纤维布的分类及不同应用场景的选择"
 keywords: "碳纤维布分类,表观布,加固布,碳纤维布选择"
-category: "carbon-fiber"
+category: "carbon-fiber-composites"
 tags: ["碳纤维布", "技术指南"]
 ---
 
