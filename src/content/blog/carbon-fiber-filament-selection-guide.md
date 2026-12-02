@@ -1,4 +1,5 @@
 ---
+category: "carbon-fiber-composites"
 slug: carbon-fiber-filament-selection-guide
 title: 碳纤维丝1K/3K/6K/12K/24K选型指南 - 如何根据应用场景选择合适的碳纤维丝规格
 date: 2026-05-25
