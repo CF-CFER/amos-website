@@ -2,7 +2,7 @@
 title: "镀镍碳纤维工艺详解：从原料到成品"
 description: "镀镍碳纤维工艺详解：从原料到成品 镀镍碳纤维的电磁屏蔽效果怎么样？ 镀镍碳纤维兼具碳纤维轻质高强和镍层导电导磁特性，电磁屏蔽效能优于普通碳纤维，适合5G、军工、电子设备。 一、镀镍碳纤维是什么？镀镍碳纤维是碳烯技术的核心产品之一。作为专业"
 pubDate: 2026-11-09
-category: "carbon-fiber"
+category: "carbon-fiber-composites"
 keywords: ["镀镍碳纤维工", "艺详解", "从原料到成品"]
 author: "Amos Composites"
 image: "/og-image.jpg"
