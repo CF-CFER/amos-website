@@ -26,7 +26,7 @@ export async function getStaticPaths() {
   });
 
   return sorted.map((post, index) => {
-    const cat = post.frontmatter.category || 'carbon-fiber';
+    const cat = post.frontmatter.category || 'carbon-fiber-composites';
     // 同分类的相关文章（排除自己），最多 5 篇
     const related = sorted
       .filter((p) => slugOf(p) !== slugOf(post) && (p.frontmatter.category || 'carbon-fiber') === cat)
@@ -55,18 +55,16 @@ const { post, related, prev, next } = Astro.props;
 const { Content } = post;
 
 const CATEGORY_LABELS = {
-  'carbon-fiber': { cn: '碳纤维综合', en: 'Carbon Fiber' },
   'carbon-fiber-filament': { cn: '碳纤维丝', en: 'Carbon Fiber Filament' },
   'carbon-fiber-powder': { cn: '碳纤维粉', en: 'Carbon Fiber Powder' },
-  'carbon-fiber-composites': { cn: '碳纤维复合材料', en: 'Carbon Fiber Composites' },
   'chopped-carbon-fiber': { cn: '短切碳纤维', en: 'Chopped Carbon Fiber' },
+  'plastic-modified-carbon': { cn: '塑料改性碳纤维', en: 'Plastic Modified Carbon Fiber' },
   'carbon-fiber-fabric': { cn: '碳纤维布', en: 'Carbon Fiber Fabric' },
-  'plastic-modified-carbon': { cn: '塑料改性碳纤维', en: 'Plastic Modified Carbon' },
-  'carbon-fiber-cable': { cn: '碳纤维线缆', en: 'Carbon Fiber Cable' },
-  'sized-carbon-fiber': { cn: '集束性碳纤维', en: 'Sized Carbon Fiber' },
+  'carbon-fiber-cable': { cn: '碳纤维绳', en: 'Carbon Fiber Rope' },
+  'carbon-fiber-composites': { cn: '碳纤维复合材料', en: 'Carbon Fiber Composites' },
 };
 const catLabel = (cat) => CATEGORY_LABELS[cat] || { cn: cat, en: cat };
-const currentCat = catLabel(post.frontmatter.category || 'carbon-fiber');
+const currentCat = catLabel(post.frontmatter.category || 'carbon-fiber-composites');
 function shortTitle(t) {
   const s = String(t || '');
   const i = s.indexOf('|');
@@ -166,7 +164,7 @@ const titleEn = _i < 0 ? '' : _t.slice(_i + 1).trim();
             </a>
           ))}
         </div>
-        <a href={`/blog?category=${post.frontmatter.category || 'carbon-fiber'}`} style="display: inline-block; margin-top: 16px; color: var(--primary); font-weight: 600; text-decoration: none;">
+        <a href={`/blog?category=${post.frontmatter.category || 'carbon-fiber-composites'}`} style="display: inline-block; margin-top: 16px; color: var(--primary); font-weight: 600; text-decoration: none;">
           查看全部{currentCat.cn}文章 →
         </a>
       </section>
