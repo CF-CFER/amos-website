@@ -4,23 +4,74 @@ import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 
 export async function getStaticPaths() {
+  // 辅助函数内联在此，避免 Astro 编译时提升导致作用域丢失
+  function slugOf(post) {
+    const f = String(post.file || '');
+    return post.frontmatter.slug
+      || post.frontmatter.canonical?.replace('/articles/', '')
+      || f.split(/[\\/]/).pop()?.replace(/\.md$/, '')
+      || '';
+  }
+  function dateOf(post) {
+    return new Date(post.frontmatter.date || post.frontmatter.pubDate).getTime() || 0;
+  }
   const blogPosts = await Astro.glob('../../content/blog/*.md');
   const articlePosts = await Astro.glob('../../content/articles/*.md');
   const allPosts = [...blogPosts, ...articlePosts];
-  
-  return allPosts.map((post) => {
-    const slug = post.frontmatter.slug || 
-                 post.frontmatter.canonical?.replace('/articles/', '') || 
-                 post.file?.split('/').pop().replace('.md', '');
+
+  // 稳定排序：日期倒序 + slug 次序
+  const sorted = allPosts.sort((a, b) => {
+    const diff = dateOf(b) - dateOf(a);
+    return diff !== 0 ? diff : String(slugOf(a)).localeCompare(String(slugOf(b)));
+  });
+
+  return sorted.map((post, index) => {
+    const cat = post.frontmatter.category || 'carbon-fiber';
+    // 同分类的相关文章（排除自己），最多 5 篇
+    const related = sorted
+      .filter((p) => slugOf(p) !== slugOf(post) && (p.frontmatter.category || 'carbon-fiber') === cat)
+      .slice(0, 5)
+      .map((p) => ({ slug: slugOf(p), title: String(p.frontmatter.title || '') }));
+    // 上一篇 / 下一篇（按时间线）
+    const prev = index > 0 ? { slug: slugOf(sorted[index - 1]), title: String(sorted[index - 1].frontmatter.title || '') } : null;
+    const next = index < sorted.length - 1 ? { slug: slugOf(sorted[index + 1]), title: String(sorted[index + 1].frontmatter.title || '') } : null;
     return {
-      params: { slug },
-      props: { post },
+      params: { slug: slugOf(post) },
+      props: { post, related, prev, next, category: cat },
     };
   });
 }
 
-const { post } = Astro.props;
+// 组件模板用的 slug 解析（Astro 会保留在组件作用域）
+function getSlug(post) {
+  const f = String(post.file || '');
+  return post.frontmatter.slug
+    || post.frontmatter.canonical?.replace('/articles/', '')
+    || f.split(/[\\/]/).pop()?.replace(/\.md$/, '')
+    || '';
+}
+
+const { post, related, prev, next } = Astro.props;
 const { Content } = post;
+
+const CATEGORY_LABELS = {
+  'carbon-fiber': { cn: '碳纤维综合', en: 'Carbon Fiber' },
+  'carbon-fiber-filament': { cn: '碳纤维丝', en: 'Carbon Fiber Filament' },
+  'carbon-fiber-powder': { cn: '碳纤维粉', en: 'Carbon Fiber Powder' },
+  'carbon-fiber-composites': { cn: '碳纤维复合材料', en: 'Carbon Fiber Composites' },
+  'chopped-carbon-fiber': { cn: '短切碳纤维', en: 'Chopped Carbon Fiber' },
+  'carbon-fiber-fabric': { cn: '碳纤维布', en: 'Carbon Fiber Fabric' },
+  'plastic-modified-carbon': { cn: '塑料改性碳纤维', en: 'Plastic Modified Carbon' },
+  'carbon-fiber-cable': { cn: '碳纤维线缆', en: 'Carbon Fiber Cable' },
+  'sized-carbon-fiber': { cn: '集束性碳纤维', en: 'Sized Carbon Fiber' },
+};
+const catLabel = (cat) => CATEGORY_LABELS[cat] || { cn: cat, en: cat };
+const currentCat = catLabel(post.frontmatter.category || 'carbon-fiber');
+function shortTitle(t) {
+  const s = String(t || '');
+  const i = s.indexOf('|');
+  return (i < 0 ? s : s.slice(0, i)).trim();
+}
 const _t = String(post.frontmatter.title || '');
 const _i = _t.indexOf('|');
 const titleCn = (_i < 0 ? _t : _t.slice(0, _i)).trim();
@@ -31,7 +82,7 @@ const titleEn = _i < 0 ? '' : _t.slice(_i + 1).trim();
   title={`${post.frontmatter.title} - 碳烯技术博客`}
   description={post.frontmatter.description}
   keywords={post.frontmatter.keywords}
-  canonical={`/blog/${post.frontmatter.slug || post.frontmatter.canonical?.replace('/articles/', '') || post.file?.split('/').pop().replace('.md', '')}`}
+  canonical={`/blog/${getSlug(post)}`}
 >
   <Header />
 
@@ -82,6 +133,44 @@ const titleEn = _i < 0 ? '' : _t.slice(_i + 1).trim();
     <div style="line-height: 1.8; color: var(--text); font-size: 1.05rem;">
       <Content />
     </div>
+
+    <!-- 上一篇 / 下一篇 -->
+    {(prev || next) && (
+      <nav style="margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;">
+        {prev ? (
+          <a href={`/blog/${prev.slug}`} style="flex: 1 1 240px; color: var(--primary); text-decoration: none; border: 1px solid var(--border); border-radius: 8px; padding: 14px 18px;">
+            <span style="display:block; font-size: 0.75rem; color: var(--text-light); margin-bottom: 4px;">← 上一篇 / Previous</span>
+            <span style="display:block; font-weight: 600;">{shortTitle(prev.title)}</span>
+          </a>
+        ) : <span style="flex: 1 1 240px;"></span>}
+        {next ? (
+          <a href={`/blog/${next.slug}`} style="flex: 1 1 240px; color: var(--primary); text-decoration: none; border: 1px solid var(--border); border-radius: 8px; padding: 14px 18px; text-align: right;">
+            <span style="display:block; font-size: 0.75rem; color: var(--text-light); margin-bottom: 4px;">下一篇 / Next →</span>
+            <span style="display:block; font-weight: 600;">{shortTitle(next.title)}</span>
+          </a>
+        ) : <span style="flex: 1 1 240px;"></span>}
+      </nav>
+    )}
+
+    <!-- 同分类相关阅读 -->
+    {related.length > 0 && (
+      <section style="margin-top: 56px;">
+        <h2 style="font-size: 1.4rem; font-weight: 800; color: var(--primary); margin-bottom: 8px;">
+          相关阅读 · {currentCat.cn}
+          <span style="display:block; font-size: 0.6em; font-weight: 500; opacity: 0.7; margin-top: 4px;">Related Articles · {currentCat.en}</span>
+        </h2>
+        <div style="display: grid; gap: 12px; margin-top: 20px;">
+          {related.map((r) => (
+            <a href={`/blog/${r.slug}`} style="display: block; padding: 16px 20px; background: var(--bg-alt); border: 1px solid var(--border); border-radius: 8px; color: var(--primary); text-decoration: none; font-weight: 600;">
+              {shortTitle(r.title)}
+            </a>
+          ))}
+        </div>
+        <a href={`/blog?category=${post.frontmatter.category || 'carbon-fiber'}`} style="display: inline-block; margin-top: 16px; color: var(--primary); font-weight: 600; text-decoration: none;">
+          查看全部{currentCat.cn}文章 →
+        </a>
+      </section>
+    )}
 
     <!-- 文章底部CTA -->
     <div style="margin-top: 64px; padding: 32px; background: var(--bg-alt); border-radius: 12px; text-align: center;">
