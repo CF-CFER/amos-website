@@ -2,7 +2,7 @@
 title: "集束性碳纤维是什么｜集束性对分散与性能的影响2026 | Carbon Fiber Bundle Integrity: Sizing, Dispersion & Performance"
 description: "集束性碳纤维是什么 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持 1kg 试样、MSDS/RoHS 2.0/REACH/COA。"
 pubDate: 2026-12-01
-category: "sized-carbon-fiber"
+category: "plastic-modified-carbon"
 keywords: ["集束性碳纤维", "碳纤维集束性", "上浆剂", "carbon fiber sizing bundle integrity"]
 tags: ["集束性碳纤维", "碳纤维集束性", "上浆剂", "carbon fiber sizing bundle integrity"]
 author: "Amos Composites / 碳烯技术"
