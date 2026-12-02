@@ -8,12 +8,43 @@ const blogPosts = await Astro.glob('../content/blog/*.md');
 const articlePosts = await Astro.glob('../content/articles/*.md');
 const allPosts = [...blogPosts, ...articlePosts];
 
-// 按日期排序（支持 date 和 pubDate 两种格式）
+function postSlug(post) {
+  const f = String(post.file || '');
+  return post.frontmatter.slug
+    || post.frontmatter.canonical?.replace('/articles/', '')
+    || f.split(/[\\/]/).pop()?.replace(/\.md$/, '')
+    || '';
+}
+
+// 按日期排序（支持 date 和 pubDate 两种格式）；同一天按 slug 次级排序，保证顺序稳定
 const sortedPosts = allPosts.sort((a, b) => {
   const dateA = a.frontmatter.date || a.frontmatter.pubDate;
   const dateB = b.frontmatter.date || b.frontmatter.pubDate;
-  return new Date(dateB).getTime() - new Date(dateA).getTime();
+  const diff = new Date(dateB).getTime() - new Date(dateA).getTime();
+  if (diff !== 0) return diff;
+  return String(postSlug(a)).localeCompare(String(postSlug(b)));
 });
+
+// 分类中文/英文对照（统一规范 slug）
+const CATEGORY_LABELS = {
+  'carbon-fiber': { cn: '碳纤维综合', en: 'Carbon Fiber' },
+  'carbon-fiber-filament': { cn: '碳纤维丝', en: 'Carbon Fiber Filament' },
+  'carbon-fiber-powder': { cn: '碳纤维粉', en: 'Carbon Fiber Powder' },
+  'carbon-fiber-composites': { cn: '碳纤维复合材料', en: 'Carbon Fiber Composites' },
+  'chopped-carbon-fiber': { cn: '短切碳纤维', en: 'Chopped Carbon Fiber' },
+  'carbon-fiber-fabric': { cn: '碳纤维布', en: 'Carbon Fiber Fabric' },
+  'plastic-modified-carbon': { cn: '塑料改性碳纤维', en: 'Plastic Modified Carbon' },
+  'carbon-fiber-cable': { cn: '碳纤维线缆', en: 'Carbon Fiber Cable' },
+  'sized-carbon-fiber': { cn: '集束性碳纤维', en: 'Sized Carbon Fiber' },
+};
+
+// 统计每类文章数
+const categoryCounts = {};
+for (const post of allPosts) {
+  const cat = post.frontmatter.category || 'carbon-fiber';
+  categoryCounts[cat] = (categoryCounts[cat] || 0) + 1;
+}
+const categories = Object.keys(categoryCounts).sort((a, b) => categoryCounts[b] - categoryCounts[a]);
 
 // 拆「中文 | English」为上下两行：上面中文大字，下面小英文
 function splitTitle(t) {
@@ -21,6 +52,9 @@ function splitTitle(t) {
   const i = s.indexOf('|');
   if (i < 0) return { cn: s.trim(), en: '' };
   return { cn: s.slice(0, i).trim(), en: s.slice(i + 1).trim() };
+}
+function catLabel(cat) {
+  return CATEGORY_LABELS[cat] || { cn: cat, en: cat };
 }
 ---
 
@@ -42,20 +76,41 @@ function splitTitle(t) {
     </p>
   </section>
 
-  <section style="padding: 64px 24px; max-width: 1200px; margin: 0 auto;">
-    <h2 style="font-size: 1.8rem; font-weight: 800; color: var(--primary); margin-bottom: 32px;">
-      最新文章
-      <span style="display:block; font-size: 0.5em; font-weight: 500; opacity: 0.7; letter-spacing: 0.5px; margin-top: 4px;">Latest Articles</span>
+  <section style="padding: 48px 24px 24px; max-width: 1200px; margin: 0 auto;">
+    <h2 style="font-size: 1.8rem; font-weight: 800; color: var(--primary); margin-bottom: 20px;">
+      按分类浏览
+      <span style="display:block; font-size: 0.5em; font-weight: 500; opacity: 0.7; letter-spacing: 0.5px; margin-top: 4px;">Browse by Category</span>
     </h2>
+    <div id="category-filter" style="display: flex; flex-wrap: wrap; gap: 10px;">
+      <button type="button" class="cat-btn active" data-cat="all" style="background: var(--primary); color: white; border: 1px solid var(--primary); padding: 10px 18px; border-radius: 24px; cursor: pointer; font-size: 0.95rem; text-align: center;">
+        <span style="display:block; font-weight: 700;">全部文章</span>
+        <span style="display:block; font-size: 0.7em; opacity: 0.85; margin-top: 2px;">All · {allPosts.length}</span>
+      </button>
+      {categories.map((cat) => {
+        const lb = catLabel(cat);
+        return (
+        <button type="button" class="cat-btn" data-cat={cat} style="background: var(--bg-alt); color: var(--text); border: 1px solid var(--border); padding: 10px 18px; border-radius: 24px; cursor: pointer; font-size: 0.95rem; text-align: center;">
+          <span style="display:block; font-weight: 700;">{lb.cn}</span>
+          <span style="display:block; font-size: 0.7em; opacity: 0.65; margin-top: 2px;">{lb.en} · {categoryCounts[cat]}</span>
+        </button>
+        );
+      })}
+    </div>
+    <p id="filter-status" style="margin-top: 14px; color: var(--text-light); font-size: 0.9rem;">共 {sortedPosts.length} 篇文章 · 按发布时间倒序</p>
+  </section>
 
-    <div style="display: grid; gap: 24px;">
+  <section style="padding: 16px 24px 64px; max-width: 1200px; margin: 0 auto;">
+    <div id="post-grid" style="display: grid; gap: 24px;">
       {sortedPosts.map((post) => {
         const tt = splitTitle(post.frontmatter.title);
+        const cat = post.frontmatter.category || 'carbon-fiber';
+        const lb = catLabel(cat);
+        const slug = postSlug(post);
         return (
-        <article style="background: var(--bg-alt); border-radius: 12px; padding: 32px; border: 1px solid var(--border);">
+        <article class="post-card" data-category={cat} style="background: var(--bg-alt); border-radius: 12px; padding: 32px; border: 1px solid var(--border);">
           <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
             <h3 style="font-size: 1.3rem; font-weight: 700; color: var(--primary); margin: 0;">
-              <a href={`/blog/${post.frontmatter.slug || post.frontmatter.canonical?.replace('/articles/', '') || post.file?.split('/').pop().replace('.md', '')}`} style="color: inherit; text-decoration: none;">
+              <a href={`/blog/${slug}`} style="color: inherit; text-decoration: none;">
                 <span style="display:block;">{tt.cn}</span>
                 {tt.en && <span style="display:block; font-size: 0.55em; font-weight: 500; opacity: 0.65; margin-top: 3px; letter-spacing: 0.3px;">{tt.en}</span>}
               </a>
@@ -67,7 +122,10 @@ function splitTitle(t) {
           <p style="color: var(--text-light); font-size: 0.95rem; line-height: 1.6; margin-bottom: 16px;">
             {post.frontmatter.description}
           </p>
-          <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+          <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center;">
+            <a href={`/blog?category=${cat}`} data-cat-link={cat} style="background: var(--primary); color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.8rem; text-decoration: none;">
+              {lb.cn}
+            </a>
             {post.frontmatter.tags?.map((tag: string) => (
               <span style="background: var(--bg); color: var(--text-light); padding: 4px 12px; border-radius: 20px; font-size: 0.8rem;">
                 {tag}
@@ -102,3 +160,51 @@ function splitTitle(t) {
 
   <Footer />
 </Layout>
+
+<script>
+  const buttons = document.querySelectorAll('.cat-btn');
+  const cards = document.querySelectorAll('.post-card');
+  const status = document.getElementById('filter-status');
+
+  function btnLabel(cat) {
+    const b = document.querySelector(`.cat-btn[data-cat="${cat}"] span`);
+    return b ? (b.textContent || cat) : cat;
+  }
+  function applyFilter(cat) {
+    let shown = 0;
+    cards.forEach((card) => {
+      const match = cat === 'all' || card.getAttribute('data-category') === cat;
+      (card as HTMLElement).style.display = match ? '' : 'none';
+      if (match) shown++;
+    });
+    buttons.forEach((btn) => {
+      const on = btn.getAttribute('data-cat') === cat;
+      btn.classList.toggle('active', on);
+      const style = (btn as HTMLElement).style;
+      style.background = on ? 'var(--primary)' : 'var(--bg-alt)';
+      style.color = on ? '#fff' : 'var(--text)';
+      style.borderColor = on ? 'var(--primary)' : 'var(--border)';
+    });
+    if (status) {
+      const label = cat === 'all' ? '全部文章' : btnLabel(cat);
+      status.textContent = `${label} · ${shown} 篇文章 · 按发布时间倒序`;
+    }
+  }
+  buttons.forEach((btn) => {
+    btn.addEventListener('click', () => applyFilter(btn.getAttribute('data-cat') || 'all'));
+  });
+  document.querySelectorAll('[data-cat-link]').forEach((link) => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      const cat = link.getAttribute('data-cat-link') || 'all';
+      applyFilter(cat);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  });
+  // 支持 /blog?category=xxx 直达分类
+  const params = new URLSearchParams(window.location.search);
+  const initial = params.get('category');
+  if (initial && document.querySelector(`.cat-btn[data-cat="${initial}"]`)) {
+    applyFilter(initial);
+  }
+</script>
