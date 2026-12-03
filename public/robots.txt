@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://amoscomposites.cn/sitemap.xml
+Sitemap: https://amoscomposites.cn/sitemap-index.xml
 
 User-agent: GPTBot
 Allow: /
