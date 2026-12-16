@@ -1,6 +1,23 @@
 ---
 const { title, description, keywords, canonical, schema = {} } = Astro.props;
 
+// === hreflang 多语言互指 2026-12-16 ===
+// 中文主站 www.txjs888.cn  <->  英文/海外站 amoscomposites.cn
+// en/x-default 全站输出；zh-CN 仅两站都有对应页时输出，避免指向不存在页面
+const _path = canonical || Astro.url.pathname || '/';
+const _enSelf = `https://amoscomposites.cn${_path}`;
+const _norm = String(_path).split('?')[0].replace(/\/+$/, '') || '/';
+const _zhMap = {
+  '/': 'https://www.txjs888.cn/',
+  '/about': 'https://www.txjs888.cn/about/',
+  '/carbon-fiber-filament': 'https://www.txjs888.cn/carbon-fiber-filament/',
+  '/carbon-fiber-powder': 'https://www.txjs888.cn/carbon-fiber-powder/',
+  '/chopped-carbon-fiber': 'https://www.txjs888.cn/chopped-carbon-fiber/',
+  '/carbon-fiber-fabric': 'https://www.txjs888.cn/carbon-fiber-fabric/',
+  '/nickel-plated-carbon': 'https://www.txjs888.cn/nickel-plated-carbon-fiber/',
+};
+const _zhUrl = _zhMap[_norm] || null;
+
 const organizationSchema = {
   "@context": "https://schema.org",
   "@type": "Organization",
@@ -70,6 +87,11 @@ if (Object.keys(schema).length === 0) {
   
   <!-- Canonical -->
   <link rel="canonical" href={`https://amoscomposites.cn${canonical || ''}`} />
+  
+  <!-- hreflang 多语言互指 (zh-CN txjs888.cn <-> en amoscomposites.cn) -->
+  <link rel="alternate" hreflang="en" href={_enSelf} />
+  <link rel="alternate" hreflang="x-default" href={_zhUrl || 'https://www.txjs888.cn/'} />
+  {_zhUrl && <link rel="alternate" hreflang="zh-CN" href={_zhUrl} />}
   
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
