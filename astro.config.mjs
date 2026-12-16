@@ -11,7 +11,7 @@ export default defineConfig({
   markdown: {
     rehypePlugins: [rehypeH1ToH2]
   },
-  integrations: [sitemap({ lastmod: () => new Date('2026-12-16T00:00:00Z') })],
+  integrations: [sitemap()],
   build: {
     format: 'file'
   }
