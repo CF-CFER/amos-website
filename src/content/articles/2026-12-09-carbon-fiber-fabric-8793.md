@@ -1,6 +1,6 @@
 ---
 title: "碳纤维布复合材料加固技术 | Carbon Fiber Fabric Reinforcement Technology"
-description: "碳纤维布复合材料加固技术 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持试样与技术资料。"
+description: "碳纤维布复合材料加固技术 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术有限公司 ISO 9001 认证供应，支持试样与技术资料。"
 pubDate: 2026-12-09
 category: "carbon-fiber-fabric"
 keywords: ["碳纤维布", "结构加固", "复合材料", "carbon fiber fabric"]
@@ -13,7 +13,7 @@ slug: "2026-12-09-carbon-fiber-fabric-8793"
 # 碳纤维布复合材料加固技术
 *Carbon Fiber Fabric Reinforcement Technology*
 
-采购结构加固用**碳纤维布**，先核对原丝K数、克重和复合材检测报告，再比较单价。碳烯技术（深圳）有限公司（Amos Composites）AMOS-CF200/CF300 单向 carbon fiber fabric，支持按梁、板、柱加固方案选布、配胶并提供批次资料。
+采购结构加固用**碳纤维布**，先核对原丝K数、克重和复合材检测报告，再比较单价。碳烯技术有限公司（Amos Composites）AMOS-CF200/CF300 单向 carbon fiber fabric，支持按梁、板、柱加固方案选布、配胶并提供批次资料。
 
 ## AMOS-CF系列碳纤维布规格参数表
 *Specification Table for AMOS-CF Series Carbon Fiber Fabric*
@@ -108,6 +108,6 @@ slug: "2026-12-09-carbon-fiber-fabric-8793"
 **采购时需要厂家提供哪些资料，最容易漏哪一项？**  
 建议要布材TDS、原丝与批次追溯资料、复合材有效检测报告、配套胶资料及储存施工说明。最容易漏的是把原丝强度报告当作复合材合格证明，导致设计指标与供货文件无法对应。
 
-因此，采购**碳纤维布**不应只问每卷价格，而应按**结构加固**计算锁定克重、方向、复合材性能和配胶体系，再以批次资料与现场验收闭环。需要 AMOS-CF200/CF300 carbon fiber fabric 的选型、样布、技术资料或项目采购报价，欢迎联系碳烯技术（深圳）有限公司（Amos Composites）。
+因此，采购**碳纤维布**不应只问每卷价格，而应按**结构加固**计算锁定克重、方向、复合材性能和配胶体系，再以批次资料与现场验收闭环。需要 AMOS-CF200/CF300 carbon fiber fabric 的选型、样布、技术资料或项目采购报价，欢迎联系碳烯技术有限公司（Amos Composites）。
 
-碳烯技术（深圳）有限公司，微信搜索“碳烯技术”或访问 www.amoscomposites.cn。
+碳烯技术有限公司，微信搜索“碳烯技术”或访问 www.amoscomposites.cn。

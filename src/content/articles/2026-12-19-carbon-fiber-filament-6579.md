@@ -1,6 +1,6 @@
 ---
 title: "碳纤维丝在航空航天领域的最新应用 | Carbon Fiber Filament in Aerospace Applications"
-description: "碳纤维丝在航空航天领域的最新应用 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持试样与技术资料。"
+description: "碳纤维丝在航空航天领域的最新应用 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术有限公司 ISO 9001 认证供应，支持试样与技术资料。"
 pubDate: 2026-12-19
 category: "carbon-fiber-filament"
 keywords: ["碳纤维丝", "T300", "T700", "航空航天", "carbon fiber filament"]
@@ -14,7 +14,7 @@ slug: "2026-12-19-carbon-fiber-filament-6579"
 
 *Carbon Fiber Filament in Aerospace Applications*
 
-采购航空航天用碳纤维丝，别只比强度：丝束 K、线密度 tex、上浆与树脂匹配同样决定良率。碳烯技术（深圳）有限公司（Amos Composites）支持 T300、T700 碳纤维丝选型、索样与批量采购，服务预浸料、编织、缠绕及自动铺放场景。
+采购航空航天用碳纤维丝，别只比强度：丝束 K、线密度 tex、上浆与树脂匹配同样决定良率。碳烯技术有限公司（Amos Composites）支持 T300、T700 碳纤维丝选型、索样与批量采购，服务预浸料、编织、缠绕及自动铺放场景。
 
 对工程团队而言，所谓“最新应用”并不只是把铝合金零件换成复合材料，而是设计、材料和制造方式一起变化：大型客机继续提高复材结构的集成度，无人机与 eVTOL 更关注轻量化和节拍，卫星批产强调尺寸稳定与一致性，缠绕压力容器则把纤维强度转化率放到核心位置。这些场景对 carbon fiber filament 的要求并不相同，用一张“高强度”宣传页覆盖全部工况，往往会在打样阶段付出代价。
 
@@ -107,4 +107,4 @@ T300 级碳纤维丝工艺成熟、规格覆盖细，适合许多次承力结构
 
 *Conclusion: turn carbon fiber filament procurement parameters into drawing and inspection requirements*
 
-航空航天用碳纤维丝的最新应用，最终仍要落到可制造、可复验和可追溯。无论选择 T300、T700，还是评估更高强度或高模量方案，都请把 K 数、tex、上浆、树脂与工艺一起锁定，再开展批量采购。需要碳纤维丝选型、索样、COA 验收清单或稳定供货，可联系碳烯技术（深圳）有限公司（Amos Composites），微信搜索“碳烯技术”或访问 www.amoscomposites.cn。
+航空航天用碳纤维丝的最新应用，最终仍要落到可制造、可复验和可追溯。无论选择 T300、T700，还是评估更高强度或高模量方案，都请把 K 数、tex、上浆、树脂与工艺一起锁定，再开展批量采购。需要碳纤维丝选型、索样、COA 验收清单或稳定供货，可联系碳烯技术有限公司（Amos Composites），微信搜索“碳烯技术”或访问 www.amoscomposites.cn。

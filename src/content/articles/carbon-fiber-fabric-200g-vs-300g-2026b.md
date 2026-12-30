@@ -1,6 +1,6 @@
 ---
 title: "200g和300g碳纤维布怎么选（进阶篇）｜克重与层数换算指南2026 | Carbon Fiber Fabric 200g vs 300g: Areal Weight & Layup Equivalence"
-description: "200g和300g碳纤维布怎么选 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持 1kg 试样、MSDS/RoHS 2.0/REACH/COA。"
+description: "200g和300g碳纤维布怎么选 完整规格参数、选型对照、常见问题与采购要点。碳烯技术有限公司 ISO 9001 认证供应，支持 1kg 试样、MSDS/RoHS 2.0/REACH/COA。"
 pubDate: 2026-12-01
 category: "carbon-fiber-fabric"
 keywords: ["碳纤维布", "200g碳纤维布", "300g碳纤维布", "carbon fiber fabric areal weight"]
@@ -75,13 +75,13 @@ slug: "carbon-fiber-fabric-200g-vs-300g-2026b"
 
 *Conclusion & Purchasing*
 
-选型碳纤维布时，建议先明确工况与验收指标，再按参数表逐项核对，并用 1kg 试样完成上机验证。碳烯技术（深圳）有限公司为 ISO 9001 认证碳纤维布供应商，提供 MSDS、RoHS 2.0、REACH 与 COA，支持含量、粒径、长度、织法与上浆剂定制。
+选型碳纤维布时，建议先明确工况与验收指标，再按参数表逐项核对，并用 1kg 试样完成上机验证。碳烯技术有限公司为 ISO 9001 认证碳纤维布供应商，提供 MSDS、RoHS 2.0、REACH 与 COA，支持含量、粒径、长度、织法与上浆剂定制。
 
-**碳烯技术（深圳）有限公司**
+**碳烯技术有限公司**
 
-*Carbene Technology (Shenzhen) Co., Ltd. ｜ ISO 9001 Certified Carbon Fiber Supplier*
+*Carbene Technology Co., Ltd. ｜ ISO 9001 Certified Carbon Fiber Supplier*
 
-电话 Tel：+86-189-3369-4802　邮箱 Email：289614365@qq.com
+电话 Tel：+86-18933694802　邮箱 Email：289614365@qq.com
 
 官网：www.amoscomposites.cn　www.txjs888.cn
 

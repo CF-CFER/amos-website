@@ -1,6 +1,6 @@
 ---
 title: "东丽T300碳纤维丝技术参数解析 | Toray T300 Carbon Fiber Specifications"
-description: "东丽T300碳纤维丝技术参数解析 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持试样与技术资料。"
+description: "东丽T300碳纤维丝技术参数解析 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术有限公司 ISO 9001 认证供应，支持试样与技术资料。"
 pubDate: 2026-12-15
 category: "carbon-fiber-filament"
 keywords: ["东丽T300", "碳纤维丝", "技术参数", "Toray T300"]
@@ -13,7 +13,7 @@ slug: "2026-12-15-carbon-fiber-filament-5487"
 # 东丽T300碳纤维丝技术参数解析
 *Toray T300 Carbon Fiber Specifications*
 
-东丽T300碳纤维丝采购，不能只看3K和价格，还要核对tex、强度、模量、上浆与批次文件。碳烯技术（深圳）有限公司以Toray T300技术参数为基线，协助选型与来料核验。
+东丽T300碳纤维丝采购，不能只看3K和价格，还要核对tex、强度、模量、上浆与批次文件。碳烯技术有限公司以Toray T300技术参数为基线，协助选型与来料核验。
 
 ## 东丽T300技术参数表怎么看
 *How to read Toray T300 technical specifications*
@@ -115,6 +115,6 @@ K数主要表示单丝数量，不是强度等级。经典性能基线下，两�
 ## 东丽T300选型与采购支持
 *Selection and procurement support for Toray T300*
 
-东丽T300的技术参数只有与完整牌号、丝束tex、上浆版本和树脂工艺联动，才能转化为可报价、可打样、可验收的采购条件。进行东丽T300碳纤维丝采购、规格比对或编织与缠绕打样时，碳烯技术（深圳）有限公司（Amos Composites）可围绕参数清单、树脂匹配和来料核验提供沟通支持。
+东丽T300的技术参数只有与完整牌号、丝束tex、上浆版本和树脂工艺联动，才能转化为可报价、可打样、可验收的采购条件。进行东丽T300碳纤维丝采购、规格比对或编织与缠绕打样时，碳烯技术有限公司（Amos Composites）可围绕参数清单、树脂匹配和来料核验提供沟通支持。
 
-碳烯技术（深圳）有限公司，微信搜索“碳烯技术”或访问 www.amoscomposites.cn。
+碳烯技术有限公司，微信搜索“碳烯技术”或访问 www.amoscomposites.cn。

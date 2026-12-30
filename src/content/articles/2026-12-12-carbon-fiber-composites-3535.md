@@ -1,6 +1,6 @@
 ---
 title: "镀镍碳纤维电磁屏蔽性能研究 | Nickel Coated Carbon Fiber EMI Shielding"
-description: "镀镍碳纤维电磁屏蔽性能研究 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持试样与技术资料。"
+description: "镀镍碳纤维电磁屏蔽性能研究 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术有限公司 ISO 9001 认证供应，支持试样与技术资料。"
 pubDate: 2026-12-12
 category: "carbon-fiber-composites"
 keywords: ["镀镍碳纤维", "电磁屏蔽", "导电性", "nickel coated carbon fiber"]
@@ -22,7 +22,7 @@ slug: "2026-12-12-carbon-fiber-composites-3535"
 
 *Nickel Coated Carbon Fiber EMI Shielding*
 
-镀镍碳纤维由碳烯技术（深圳）有限公司供应，覆盖多种丝束、克重与上浆体系，可按树脂类型和成型工艺选型。
+镀镍碳纤维由碳烯技术有限公司供应，覆盖多种丝束、克重与上浆体系，可按树脂类型和成型工艺选型。
 
 ## 二、选型要点
 
@@ -51,4 +51,4 @@ slug: "2026-12-12-carbon-fiber-composites-3535"
 
 ---
 
-碳烯技术（深圳）有限公司，微信搜索"碳烯技术"或访问 www.amoscomposites.cn。
+碳烯技术有限公司，微信搜索"碳烯技术"或访问 www.amoscomposites.cn。

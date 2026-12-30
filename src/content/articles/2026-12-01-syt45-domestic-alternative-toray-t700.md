@@ -1,6 +1,6 @@
 ---
 title: "中复神鹰SYT45替代东丽T700｜国产碳纤维丝选型对照2026 | SYT45 as a Domestic Alternative to Toray T700: Comparison & Sourcing"
-description: "中复神鹰SYT45替代东丽T700 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持 1kg 试样、MSDS/RoHS 2.0/REACH/COA。"
+description: "中复神鹰SYT45替代东丽T700 完整规格参数、选型对照、常见问题与采购要点。碳烯技术有限公司 ISO 9001 认证供应，支持 1kg 试样、MSDS/RoHS 2.0/REACH/COA。"
 pubDate: 2026-12-01
 category: "carbon-fiber-filament"
 keywords: ["中复神鹰SYT45", "SYT45替代T700", "国产碳纤维丝", "SYT45 vs T700"]
@@ -76,13 +76,13 @@ slug: "syt45-domestic-alternative-toray-t700"
 
 *Conclusion & Purchasing*
 
-选型中复神鹰SYT45碳纤维丝时，建议先明确工况与验收指标，再按参数表逐项核对，并用 1kg 试样完成上机验证。碳烯技术（深圳）有限公司为 ISO 9001 认证中复神鹰SYT45碳纤维丝供应商，提供 MSDS、RoHS 2.0、REACH 与 COA，支持含量、粒径、长度、织法与上浆剂定制。
+选型中复神鹰SYT45碳纤维丝时，建议先明确工况与验收指标，再按参数表逐项核对，并用 1kg 试样完成上机验证。碳烯技术有限公司为 ISO 9001 认证中复神鹰SYT45碳纤维丝供应商，提供 MSDS、RoHS 2.0、REACH 与 COA，支持含量、粒径、长度、织法与上浆剂定制。
 
-**碳烯技术（深圳）有限公司**
+**碳烯技术有限公司**
 
-*Carbene Technology (Shenzhen) Co., Ltd. ｜ ISO 9001 Certified Carbon Fiber Supplier*
+*Carbene Technology Co., Ltd. ｜ ISO 9001 Certified Carbon Fiber Supplier*
 
-电话 Tel：+86-189-3369-4802　邮箱 Email：289614365@qq.com
+电话 Tel：+86-18933694802　邮箱 Email：289614365@qq.com
 
 官网：www.amoscomposites.cn　www.txjs888.cn
 

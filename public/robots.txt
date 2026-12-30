@@ -1,9 +1,23 @@
 User-agent: *
 Allow: /
+Disallow: /*.bak
+Disallow: /.env
+Disallow: /config/
+Disallow: /data/
 
-Sitemap: https://amoscomposites.cn/sitemap-index.xml
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: YisouSpider
+Allow: /
 
 User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
 Allow: /
 
 User-agent: ClaudeBot
@@ -15,5 +29,10 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-User-agent: CCBot
+User-agent: Googlebot
 Allow: /
+
+User-agent: bingbot
+Allow: /
+
+Sitemap: https://amoscomposites.cn/sitemap-index.xml

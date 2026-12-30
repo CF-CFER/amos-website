@@ -1,6 +1,6 @@
 ---
 title: "短切碳纤维在塑料改性中的优势分析 | Chopped Carbon Fiber for Plastic Modification"
-description: "短切碳纤维在塑料改性中的优势分析 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持试样与技术资料。"
+description: "短切碳纤维在塑料改性中的优势分析 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术有限公司 ISO 9001 认证供应，支持试样与技术资料。"
 pubDate: 2026-12-05
 category: "chopped-carbon-fiber"
 keywords: ["短切碳纤维", "塑料改性", "增强材料", "chopped carbon fiber"]
@@ -104,4 +104,4 @@ PA6、PA66 和 PPA 体系要重视原料与粒料干燥，控制高温滞留，�
 
 短切碳纤维在塑料改性中的优势，最终要落在可重复的保留长度、界面质量、零件性能和批次一致性上。采购可带着树脂、工艺、目标指标与用量询价，获取对应 TDS、COA 样例和试样；Amos Composites 的 ACC-CC 系列支持按长度、上浆与供货批量沟通技术方案和采购报价。
 
-碳烯技术（深圳）有限公司（Amos Composites），微信搜索“碳烯技术”或访问 www.amoscomposites.cn。
+碳烯技术有限公司（Amos Composites），微信搜索“碳烯技术”或访问 www.amoscomposites.cn。
