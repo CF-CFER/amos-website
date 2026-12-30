@@ -1,6 +1,6 @@
 ---
 title: "碳纤维丝在航空航天领域的最新应用 | Carbon Fiber Filament in Aerospace Applications"
-description: "碳纤维丝在航空航天领域的最新应用 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术有限公司 ISO 9001 认证供应，支持试样与技术资料。"
+description: "碳纤维丝在航空航天领域的最新应用 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持试样与技术资料。"
 pubDate: 2026-12-30
 category: "carbon-fiber-filament"
 keywords: ["碳纤维丝", "T300", "T700", "航空航天", "carbon fiber filament"]
@@ -22,7 +22,7 @@ slug: "2026-12-30-carbon-fiber-filament-1218"
 
 *Carbon Fiber Filament in Aerospace Applications*
 
-碳纤维丝由碳烯技术有限公司供应，覆盖多种丝束、克重与上浆体系，可按树脂类型和成型工艺选型。
+碳纤维丝由碳烯技术（深圳）有限公司供应，覆盖多种丝束、克重与上浆体系，可按树脂类型和成型工艺选型。
 
 ## 二、选型要点
 
@@ -47,8 +47,8 @@ slug: "2026-12-30-carbon-fiber-filament-1218"
 
 *Ordering & Samples*
 
-如需 碳纤维丝 的详细规格、价格或试样，请联系碳烯技术有限公司：微信搜索 txjs1688，电话 <a href="tel:18933694802">18933694802</a>，官网 [www.txjs888.cn](https://www.txjs888.cn)（点击直达主站）。
+如需 碳纤维丝 的详细规格、价格或试样，请联系碳烯技术（深圳）有限公司：微信搜索 txjs1688，电话 <a href="tel:18933694802">18933694802</a>，官网 [www.txjs888.cn](https://www.txjs888.cn)（点击直达主站）。
 
 ---
 
-碳烯技术有限公司，微信搜索"txjs1688"，官网 [www.txjs888.cn](https://www.txjs888.cn)（点击直达主站）。
+碳烯技术（深圳）有限公司，微信搜索"txjs1688"，官网 [www.txjs888.cn](https://www.txjs888.cn)（点击直达主站）。

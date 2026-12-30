@@ -1,6 +1,6 @@
 ---
 title: "碳纤维布复合材料加固技术 | Carbon Fiber Fabric Reinforcement Technology"
-description: "碳纤维布复合材料加固技术 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术有限公司 ISO 9001 认证供应，支持试样与技术资料。"
+description: "碳纤维布复合材料加固技术 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持试样与技术资料。"
 pubDate: 2026-12-05
 category: "carbon-fiber-fabric"
 keywords: ["碳纤维布", "结构加固", "复合材料", "carbon fiber fabric"]
@@ -103,4 +103,4 @@ slug: "2026-12-05-carbon-fiber-fabric-1096"
 
 碳纤维布采购的终点不是低价收货，而是让材料规格、配套胶、设计换算、施工记录和验收结果形成同一条证据链。Amos Composites 可围绕 200/300 g/m² 加固布规格，协助核对克重、丝束、分切宽度、样品实贴和批次文件，为项目询价、打样及批量采购提供清晰的技术边界。
 
-碳烯技术有限公司，微信搜索“碳烯技术”或访问 www.amoscomposites.cn。
+碳烯技术（深圳）有限公司，微信搜索“碳烯技术”或访问 www.amoscomposites.cn。

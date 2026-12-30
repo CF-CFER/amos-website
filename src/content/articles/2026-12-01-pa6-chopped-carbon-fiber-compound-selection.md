@@ -1,6 +1,6 @@
 ---
 title: "PA6短切碳纤维改性料怎么选｜含量与韧性平衡指南2026 | PA6 Chopped Carbon Fiber Compound: CF Content vs Toughness"
-description: "PA6短切碳纤维改性料怎么选 完整规格参数、选型对照、常见问题与采购要点。碳烯技术有限公司 ISO 9001 认证供应，支持 1kg 试样、MSDS/RoHS 2.0/REACH/COA。"
+description: "PA6短切碳纤维改性料怎么选 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持 1kg 试样、MSDS/RoHS 2.0/REACH/COA。"
 pubDate: 2026-12-01
 category: "plastic-modified-carbon"
 keywords: ["PA6短切碳纤维", "PA6 CF30", "碳纤维改性尼龙", "chopped carbon fiber PA6"]
@@ -53,7 +53,7 @@ PA6 是极性基体，碳纤维表面需要经过适配尼龙的上浆处理才�
 
 *Applications & Purchasing Checklist*
 
-PA6短切碳纤维改性料常用于汽车发动机周边罩盖、电动工具外壳、工业齿轮、无人机结构件。采购时要向供应商确认四件事：含量公差（±1%）、纤维长度分布、上浆剂类型、以及是否提供 MSDS 与 COA。碳烯技术有限公司支持 1kg 起试样，可按客户终端工况定制含量与长度。
+PA6短切碳纤维改性料常用于汽车发动机周边罩盖、电动工具外壳、工业齿轮、无人机结构件。采购时要向供应商确认四件事：含量公差（±1%）、纤维长度分布、上浆剂类型、以及是否提供 MSDS 与 COA。碳烯技术（深圳）有限公司支持 1kg 起试样，可按客户终端工况定制含量与长度。
 
 ## 六、常见问题（FAQ）
 
@@ -75,9 +75,9 @@ PA6短切碳纤维改性料常用于汽车发动机周边罩盖、电动工具�
 
 *Conclusion & Purchasing*
 
-选型PA6短切碳纤维改性料时，建议先明确工况与验收指标，再按参数表逐项核对，并用 1kg 试样完成上机验证。碳烯技术有限公司为 ISO 9001 认证PA6短切碳纤维改性料供应商，提供 MSDS、RoHS 2.0、REACH 与 COA，支持含量、粒径、长度、织法与上浆剂定制。
+选型PA6短切碳纤维改性料时，建议先明确工况与验收指标，再按参数表逐项核对，并用 1kg 试样完成上机验证。碳烯技术（深圳）有限公司为 ISO 9001 认证PA6短切碳纤维改性料供应商，提供 MSDS、RoHS 2.0、REACH 与 COA，支持含量、粒径、长度、织法与上浆剂定制。
 
-**碳烯技术有限公司**
+**碳烯技术（深圳）有限公司**
 
 *Carbene Technology Co., Ltd. ｜ ISO 9001 Certified Carbon Fiber Supplier*
 

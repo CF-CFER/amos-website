@@ -1,6 +1,6 @@
 ---
 title: "镀镍碳纤维电磁屏蔽性能研究 | Nickel Coated Carbon Fiber EMI Shielding"
-description: "镀镍碳纤维电磁屏蔽性能研究 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术有限公司 ISO 9001 认证供应，支持试样与技术资料。"
+description: "镀镍碳纤维电磁屏蔽性能研究 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持试样与技术资料。"
 pubDate: 2026-12-20
 category: "carbon-fiber-composites"
 keywords: ["镀镍碳纤维", "电磁屏蔽", "导电性", "nickel coated carbon fiber"]
@@ -121,8 +121,8 @@ K数表示每束单丝数量，并不直接代表镍层质量或屏蔽水平。3
 ## 镀镍碳纤维采购与打样对接
 *Start your material selection and sample evaluation*
 
-如果您的项目需要兼顾轻量化、导电性与电磁屏蔽，可带着丝束规格、树脂体系、目标频段和试样厚度进行选型。碳烯技术有限公司（Amos Composites）可提供镀镍碳纤维采购、批发、定制与打样对接，并协助把镍层、电阻和屏蔽试样条件整理成可验收的技术清单。
+如果您的项目需要兼顾轻量化、导电性与电磁屏蔽，可带着丝束规格、树脂体系、目标频段和试样厚度进行选型。碳烯技术（深圳）有限公司（Amos Composites）可提供镀镍碳纤维采购、批发、定制与打样对接，并协助把镍层、电阻和屏蔽试样条件整理成可验收的技术清单。
 
-碳烯技术有限公司（Amos Composites）  
+碳烯技术（深圳）有限公司（Amos Composites）  
 微信搜索：**txjs1688**  
 官网：**www.txjs888.cn**（唯一主站）

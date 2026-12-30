@@ -1,6 +1,6 @@
 ---
 title: "碳纤维绳在海洋工程中的应用 | Carbon Fiber Rope in Marine Engineering"
-description: "碳纤维绳在海洋工程中的应用 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术有限公司 ISO 9001 认证供应，支持试样与技术资料。"
+description: "碳纤维绳在海洋工程中的应用 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持试样与技术资料。"
 pubDate: 2026-12-19
 category: "carbon-fiber-cable"
 keywords: ["碳纤维绳", "海洋工程", "耐腐蚀", "carbon fiber rope"]
@@ -114,5 +114,5 @@ slug: "2026-12-19-carbon-fiber-cable-3725"
 
 海洋工程碳纤维绳采购的关键，是把原丝参数、编织结构、耐腐蚀验证和带接头性能写入同一份技术协议。需要耐腐蚀碳纤维绳选型、carbon fiber rope打样或批量采购报价，可联系碳烯技术（Amos Composites）进一步沟通工况与验收方案。
 
-**碳烯技术有限公司**  
+**碳烯技术（深圳）有限公司**  
 微信搜索“碳烯技术”，或访问 **www.amoscomposites.cn**。

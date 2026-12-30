@@ -1,6 +1,6 @@
 ---
 title: "PAN基与沥青基碳纤维对比 | PAN vs Pitch Based Carbon Fiber"
-description: "PAN基与沥青基碳纤维对比 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术有限公司 ISO 9001 认证供应，支持试样与技术资料。"
+description: "PAN基与沥青基碳纤维对比 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持试样与技术资料。"
 pubDate: 2026-12-06
 category: "carbon-fiber-filament"
 keywords: ["PAN基", "沥青基", "碳纤维", "对比"]
@@ -132,4 +132,4 @@ PAN基长丝的工艺窗口通常较宽。3K及相近低tex产品常用于较薄
 
 *Final Selection and Procurement Recommendations for PAN-Based Carbon Fiber*
 
-回到这份PAN基与沥青基碳纤维对比：没有明确超高模量或导热指标时，通常先以PAN基建立强度、工艺与报价基线；有明确专项指标时，再用沥青基进行层板和零件验证。需要碳纤维长丝选型、样品测试或批量采购，可联系**碳烯技术有限公司（Amos Composites）**，微信搜索“碳烯技术”或访问 **www.amoscomposites.cn**。
+回到这份PAN基与沥青基碳纤维对比：没有明确超高模量或导热指标时，通常先以PAN基建立强度、工艺与报价基线；有明确专项指标时，再用沥青基进行层板和零件验证。需要碳纤维长丝选型、样品测试或批量采购，可联系**碳烯技术（深圳）有限公司（Amos Composites）**，微信搜索“碳烯技术”或访问 **www.amoscomposites.cn**。

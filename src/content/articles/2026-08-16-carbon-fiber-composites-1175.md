@@ -49,7 +49,7 @@ image: "/og-image.jpg"
 
 ## 为什么选择碳烯技术？
 
-**碳烯技术有限公司**（Amos Composites）是专注于碳纤维材料研发、生产和销售的供应商。我们提供：
+**碳烯技术（深圳）有限公司**（Amos Composites）是专注于碳纤维材料研发、生产和销售的供应商。我们提供：
 
 - ✅ 碳纤维丝（Carbon Fiber Filament）
 - ✅ 短切碳纤维（Chopped Carbon Fiber）

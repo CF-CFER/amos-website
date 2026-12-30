@@ -1,6 +1,6 @@
 ---
 title: "碳纤维粉导电涂料应用详解 | Carbon Fiber Powder in Conductive Coatings"
-description: "碳纤维粉导电涂料应用详解 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术有限公司 ISO 9001 认证供应，支持试样与技术资料。"
+description: "碳纤维粉导电涂料应用详解 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持试样与技术资料。"
 pubDate: 2026-12-22
 category: "carbon-fiber-powder"
 keywords: ["碳纤维粉", "导电涂料", "电磁屏蔽", "carbon fiber powder"]
@@ -133,6 +133,6 @@ carbon fiber powder 的优势在于纤维跨接，短板通常是增稠、沉降
 
 *How to request carbon fiber powder samples and volume quotations*
 
-碳纤维粉用于导电涂料、抗静电涂层和电磁屏蔽时，真正需要采购的是稳定的涂层结果，而不只是一个粉末目数。碳烯技术有限公司（Amos Composites）可围绕树脂体系、粒径、分散工艺和目标电阻协助选型，提供碳纤维粉样品、TDS/COA 资料、打样沟通及批量采购报价。
+碳纤维粉用于导电涂料、抗静电涂层和电磁屏蔽时，真正需要采购的是稳定的涂层结果，而不只是一个粉末目数。碳烯技术（深圳）有限公司（Amos Composites）可围绕树脂体系、粒径、分散工艺和目标电阻协助选型，提供碳纤维粉样品、TDS/COA 资料、打样沟通及批量采购报价。
 
 微信搜索 **“txjs1688”** 添加技术联系人，或访问唯一主站 **www.txjs888.cn**。询价时附上树脂类型、施工方式、干膜厚度、目标电阻或屏蔽频段，可更快确认 Amos Composites CFP 适配规格与采购方案。

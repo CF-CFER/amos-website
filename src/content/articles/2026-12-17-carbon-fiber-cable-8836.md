@@ -1,6 +1,6 @@
 ---
 title: "碳纤维绳在海洋工程中的应用 | Carbon Fiber Rope in Marine Engineering"
-description: "碳纤维绳在海洋工程中的应用 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术有限公司 ISO 9001 认证供应，支持试样与技术资料。"
+description: "碳纤维绳在海洋工程中的应用 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持试样与技术资料。"
 pubDate: 2026-12-17
 category: "carbon-fiber-cable"
 keywords: ["碳纤维绳", "海洋工程", "耐腐蚀", "carbon fiber rope"]
@@ -14,7 +14,7 @@ slug: "2026-12-17-carbon-fiber-cable-8836"
 
 *Carbon Fiber Rope in Marine Engineering*
 
-海洋工程选用碳纤维绳，核心价值是减重、耐腐蚀与低伸长。采购 Amos Composites carbon-fiber-cable 系列，可向碳烯技术有限公司定制询价；成品破断力、端接效率和弯曲寿命须按样绳实测，不能用原丝强度直接换算。
+海洋工程选用碳纤维绳，核心价值是减重、耐腐蚀与低伸长。采购 Amos Composites carbon-fiber-cable 系列，可向碳烯技术（深圳）有限公司定制询价；成品破断力、端接效率和弯曲寿命须按样绳实测，不能用原丝强度直接换算。
 
 ## 碳纤维绳规格参数表：原丝典型值不等于成品保证值
 
@@ -146,6 +146,6 @@ slug: "2026-12-17-carbon-fiber-cable-8836"
 
 *Turning Carbon Fiber Rope Procurement Requirements into Verifiable Deliverables*
 
-因此，海洋工程采购碳纤维绳，买的不是一卷按原丝强度标价的纤维，而是可追溯原丝、稳定成绳工艺、经过验证的端接以及边界清楚的试验数据。若您正在进行碳纤维绳选型、样品采购、批量询价或定制端接，可提供水深、载荷、弯曲半径、端件图纸和验收条件；碳烯技术有限公司（Amos Composites）可围绕 carbon-fiber-cable 系列，与项目方逐项核对技术协议和验证计划。
+因此，海洋工程采购碳纤维绳，买的不是一卷按原丝强度标价的纤维，而是可追溯原丝、稳定成绳工艺、经过验证的端接以及边界清楚的试验数据。若您正在进行碳纤维绳选型、样品采购、批量询价或定制端接，可提供水深、载荷、弯曲半径、端件图纸和验收条件；碳烯技术（深圳）有限公司（Amos Composites）可围绕 carbon-fiber-cable 系列，与项目方逐项核对技术协议和验证计划。
 
-碳烯技术有限公司｜微信搜索“碳烯技术”，或访问 www.amoscomposites.cn
+碳烯技术（深圳）有限公司｜微信搜索“碳烯技术”，或访问 www.amoscomposites.cn

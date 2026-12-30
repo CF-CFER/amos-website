@@ -1,6 +1,6 @@
 ---
 title: "碳纤维复合材料新能源汽车解决方案 | Carbon Fiber Composites for EVs"
-description: "碳纤维复合材料新能源汽车解决方案 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术有限公司 ISO 9001 认证供应，支持试样与技术资料。"
+description: "碳纤维复合材料新能源汽车解决方案 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持试样与技术资料。"
 pubDate: 2026-12-09
 category: "carbon-fiber-composites"
 keywords: ["碳纤维复合材料", "新能源汽车", "轻量化", "carbon fiber composites"]
@@ -116,7 +116,7 @@ slug: "2026-12-09-carbon-fiber-composites-8091"
 
 *From Material RFQs to Validated EV Parts*
 
-新能源汽车轻量化的关键，是把载荷、铺层、连接、成型节拍与验证同步纳入碳纤维复合材料采购。若您正在寻找碳纤维织物、环氧预浸料询价，或推进电池包壳体、覆盖件及结构加强件打样，可联系碳烯技术有限公司（Amos Composites）讨论规格与采购需求。
+新能源汽车轻量化的关键，是把载荷、铺层、连接、成型节拍与验证同步纳入碳纤维复合材料采购。若您正在寻找碳纤维织物、环氧预浸料询价，或推进电池包壳体、覆盖件及结构加强件打样，可联系碳烯技术（深圳）有限公司（Amos Composites）讨论规格与采购需求。
 
-碳烯技术有限公司  
+碳烯技术（深圳）有限公司  
 微信搜索“碳烯技术”，或访问 [www.amoscomposites.cn](https://www.amoscomposites.cn)。

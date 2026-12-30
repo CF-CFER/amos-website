@@ -1,6 +1,6 @@
 ---
 title: "短切碳纤维在塑料改性中的优势分析 | Chopped Carbon Fiber for Plastic Modification"
-description: "短切碳纤维在塑料改性中的优势分析 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术有限公司 ISO 9001 认证供应，支持试样与技术资料。"
+description: "短切碳纤维在塑料改性中的优势分析 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持试样与技术资料。"
 pubDate: 2026-12-17
 category: "chopped-carbon-fiber"
 keywords: ["短切碳纤维", "塑料改性", "增强材料", "chopped carbon fiber"]
@@ -117,7 +117,7 @@ chopped carbon fiber 适合需要复杂注塑几何、自动化喂料和较高�
 
 *Turn Material Specifications into Validated Part Performance*
 
-短切碳纤维在塑料改性中的核心价值，是以合适的保留长度、分散和界面设计，换取可验证的比刚度、尺寸稳定性或导电功能，而不是堆砌原丝参数。若正在开展增强材料替换、样品打样、批量采购或报价评估，碳烯技术有限公司（Amos Composites）可围绕树脂体系、加工工艺和目标指标核对规格，并协助明确试料与验收项目。
+短切碳纤维在塑料改性中的核心价值，是以合适的保留长度、分散和界面设计，换取可验证的比刚度、尺寸稳定性或导电功能，而不是堆砌原丝参数。若正在开展增强材料替换、样品打样、批量采购或报价评估，碳烯技术（深圳）有限公司（Amos Composites）可围绕树脂体系、加工工艺和目标指标核对规格，并协助明确试料与验收项目。
 
-碳烯技术有限公司｜Amos Composites  
+碳烯技术（深圳）有限公司｜Amos Composites  
 微信搜索“碳烯技术”，或访问 www.amoscomposites.cn。

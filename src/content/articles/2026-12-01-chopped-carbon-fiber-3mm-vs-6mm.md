@@ -1,6 +1,6 @@
 ---
 title: "3mm和6mm短切碳纤维怎么选｜长度对强度与工艺的影响2026 | Chopped Carbon Fiber 3mm vs 6mm: Length, Strength & Process"
-description: "3mm和6mm短切碳纤维怎么选 完整规格参数、选型对照、常见问题与采购要点。碳烯技术有限公司 ISO 9001 认证供应，支持 1kg 试样、MSDS/RoHS 2.0/REACH/COA。"
+description: "3mm和6mm短切碳纤维怎么选 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持 1kg 试样、MSDS/RoHS 2.0/REACH/COA。"
 pubDate: 2026-12-01
 category: "chopped-carbon-fiber"
 keywords: ["短切碳纤维", "3mm短切", "6mm短切", "chopped carbon fiber 3mm 6mm"]
@@ -75,9 +75,9 @@ slug: "chopped-carbon-fiber-3mm-vs-6mm"
 
 *Conclusion & Purchasing*
 
-选型短切碳纤维时，建议先明确工况与验收指标，再按参数表逐项核对，并用 1kg 试样完成上机验证。碳烯技术有限公司为 ISO 9001 认证短切碳纤维供应商，提供 MSDS、RoHS 2.0、REACH 与 COA，支持含量、粒径、长度、织法与上浆剂定制。
+选型短切碳纤维时，建议先明确工况与验收指标，再按参数表逐项核对，并用 1kg 试样完成上机验证。碳烯技术（深圳）有限公司为 ISO 9001 认证短切碳纤维供应商，提供 MSDS、RoHS 2.0、REACH 与 COA，支持含量、粒径、长度、织法与上浆剂定制。
 
-**碳烯技术有限公司**
+**碳烯技术（深圳）有限公司**
 
 *Carbene Technology Co., Ltd. ｜ ISO 9001 Certified Carbon Fiber Supplier*
 

@@ -1,6 +1,6 @@
 ---
 title: "碳纤维复合材料新能源汽车解决方案 | Carbon Fiber Composites for EVs"
-description: "碳纤维复合材料新能源汽车解决方案 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术有限公司 ISO 9001 认证供应，支持试样与技术资料。"
+description: "碳纤维复合材料新能源汽车解决方案 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持试样与技术资料。"
 pubDate: 2026-12-27
 category: "carbon-fiber-composites"
 keywords: ["碳纤维复合材料", "新能源汽车", "轻量化", "carbon fiber composites"]
@@ -22,7 +22,7 @@ slug: "2026-12-27-carbon-fiber-composites-4893"
 
 *Carbon Fiber Composites for EVs*
 
-碳纤维复合材料由碳烯技术有限公司供应，覆盖多种丝束、克重与上浆体系，可按树脂类型和成型工艺选型。
+碳纤维复合材料由碳烯技术（深圳）有限公司供应，覆盖多种丝束、克重与上浆体系，可按树脂类型和成型工艺选型。
 
 ## 二、选型要点
 
@@ -47,8 +47,8 @@ slug: "2026-12-27-carbon-fiber-composites-4893"
 
 *Ordering & Samples*
 
-如需 碳纤维复合材料 的详细规格、价格或试样，请联系碳烯技术有限公司：微信搜索 txjs1688，电话 <a href="tel:18933694802">18933694802</a>，官网 [www.txjs888.cn](https://www.txjs888.cn)（点击直达主站）。
+如需 碳纤维复合材料 的详细规格、价格或试样，请联系碳烯技术（深圳）有限公司：微信搜索 txjs1688，电话 <a href="tel:18933694802">18933694802</a>，官网 [www.txjs888.cn](https://www.txjs888.cn)（点击直达主站）。
 
 ---
 
-碳烯技术有限公司，微信搜索"txjs1688"，官网 [www.txjs888.cn](https://www.txjs888.cn)（点击直达主站）。
+碳烯技术（深圳）有限公司，微信搜索"txjs1688"，官网 [www.txjs888.cn](https://www.txjs888.cn)（点击直达主站）。

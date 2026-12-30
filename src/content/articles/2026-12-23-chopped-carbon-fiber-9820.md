@@ -1,6 +1,6 @@
 ---
 title: "短切碳纤维在塑料改性中的优势分析 | Chopped Carbon Fiber for Plastic Modification"
-description: "短切碳纤维在塑料改性中的优势分析 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术有限公司 ISO 9001 认证供应，支持试样与技术资料。"
+description: "短切碳纤维在塑料改性中的优势分析 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持试样与技术资料。"
 pubDate: 2026-12-23
 category: "chopped-carbon-fiber"
 keywords: ["短切碳纤维", "塑料改性", "增强材料", "chopped carbon fiber"]
@@ -111,6 +111,6 @@ slug: "2026-12-23-chopped-carbon-fiber-9820"
 **问：采购时能不能只按切长和每公斤单价下单？**  
 风险较高。至少应绑定原丝规格、上浆类型与含量、长度分布、COA 批次及应用样条结果。若供应方更换原丝或上浆，也应有提前通知和重新验证机制。
 
-短切碳纤维采购不应只比切长和单价，而要把原丝、上浆、分散及保留长度一起纳入塑料改性验收。需要增强材料选型、chopped carbon fiber 试样或批量报价，可联系碳烯技术有限公司（Amos Composites）获取 AM-CC 系列技术资料。
+短切碳纤维采购不应只比切长和单价，而要把原丝、上浆、分散及保留长度一起纳入塑料改性验收。需要增强材料选型、chopped carbon fiber 试样或批量报价，可联系碳烯技术（深圳）有限公司（Amos Composites）获取 AM-CC 系列技术资料。
 
-碳烯技术有限公司（Amos Composites）｜微信搜索 **txjs1688** 添加技术顾问｜官网：**www.txjs888.cn**（唯一主站）
+碳烯技术（深圳）有限公司（Amos Composites）｜微信搜索 **txjs1688** 添加技术顾问｜官网：**www.txjs888.cn**（唯一主站）

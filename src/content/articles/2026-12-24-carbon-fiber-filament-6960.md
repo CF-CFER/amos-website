@@ -1,6 +1,6 @@
 ---
 title: "PAN基与沥青基碳纤维对比 | PAN vs Pitch Based Carbon Fiber"
-description: "PAN基与沥青基碳纤维对比 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术有限公司 ISO 9001 认证供应，支持试样与技术资料。"
+description: "PAN基与沥青基碳纤维对比 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持试样与技术资料。"
 pubDate: 2026-12-24
 category: "carbon-fiber-filament"
 keywords: ["PAN基", "沥青基", "碳纤维", "对比"]
@@ -115,5 +115,5 @@ slug: "2026-12-24-carbon-fiber-filament-6960"
 
 综上，**PAN基** 与沥青基碳纤维对比的采购重点，是先分清承力、刚度与导热的主控指标，再把 K数、tex、上浆、树脂和验收方法写进同一技术协议。Amos Composites 可据此协助选型、打样、批量采购与询价，减少“参数接近、上线却不通用”的试错。
 
-**碳烯技术有限公司 / Amos Composites**  
+**碳烯技术（深圳）有限公司 / Amos Composites**  
 碳纤维长丝选型与批量采购：微信搜索 **“txjs1688”** 添加；官网 **www.txjs888.cn**（唯一主站）。提供树脂体系、K数/tex、目标强度模量、成型工艺和预计用量，即可按统一验收口径核样核价。

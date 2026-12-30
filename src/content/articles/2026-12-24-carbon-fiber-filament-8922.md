@@ -1,6 +1,6 @@
 ---
 title: "碳纤维丝在航空航天领域的最新应用 | Carbon Fiber Filament in Aerospace Applications"
-description: "碳纤维丝在航空航天领域的最新应用 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术有限公司 ISO 9001 认证供应，支持试样与技术资料。"
+description: "碳纤维丝在航空航天领域的最新应用 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持试样与技术资料。"
 pubDate: 2026-12-24
 category: "carbon-fiber-filament"
 keywords: ["碳纤维丝", "T300", "T700", "航空航天", "carbon fiber filament"]
@@ -99,6 +99,6 @@ T300与T700级的拉伸模量都约为230 GPa，主要差别是强度和伸长�
 
 碳纤维丝在航空航天领域的竞争点，正从单一强度指标转向“牌号稳定、上浆匹配、工艺适配、批次可追溯”。如需T300/T700级carbon fiber filament选型、样纱测试或批量采购报价，欢迎提供图纸技术要求与树脂工艺信息。
 
-**碳烯技术有限公司（Amos Composites）**  
+**碳烯技术（深圳）有限公司（Amos Composites）**  
 微信搜索：**txjs1688**（客户可在微信搜索此号添加）  
 官网：**www.txjs888.cn**（唯一主站）

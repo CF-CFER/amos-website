@@ -1,6 +1,6 @@
 ---
 title: "PAN基与沥青基碳纤维对比 | PAN vs Pitch Based Carbon Fiber"
-description: "PAN基与沥青基碳纤维对比 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术有限公司 ISO 9001 认证供应，支持试样与技术资料。"
+description: "PAN基与沥青基碳纤维对比 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持试样与技术资料。"
 pubDate: 2026-12-26
 category: "carbon-fiber-filament"
 keywords: ["PAN基", "沥青基", "碳纤维", "对比"]
@@ -22,7 +22,7 @@ slug: "2026-12-26-carbon-fiber-filament-9635"
 
 *PAN vs Pitch Based Carbon Fiber*
 
-PAN基由碳烯技术有限公司供应，覆盖多种丝束、克重与上浆体系，可按树脂类型和成型工艺选型。
+PAN基由碳烯技术（深圳）有限公司供应，覆盖多种丝束、克重与上浆体系，可按树脂类型和成型工艺选型。
 
 ## 二、选型要点
 
@@ -47,8 +47,8 @@ PAN基由碳烯技术有限公司供应，覆盖多种丝束、克重与上浆�
 
 *Ordering & Samples*
 
-如需 PAN基 的详细规格、价格或试样，请联系碳烯技术有限公司：微信搜索 txjs1688，电话 <a href="tel:18933694802">18933694802</a>，官网 [www.txjs888.cn](https://www.txjs888.cn)（点击直达主站）。
+如需 PAN基 的详细规格、价格或试样，请联系碳烯技术（深圳）有限公司：微信搜索 txjs1688，电话 <a href="tel:18933694802">18933694802</a>，官网 [www.txjs888.cn](https://www.txjs888.cn)（点击直达主站）。
 
 ---
 
-碳烯技术有限公司，微信搜索"txjs1688"，官网 [www.txjs888.cn](https://www.txjs888.cn)（点击直达主站）。
+碳烯技术（深圳）有限公司，微信搜索"txjs1688"，官网 [www.txjs888.cn](https://www.txjs888.cn)（点击直达主站）。
