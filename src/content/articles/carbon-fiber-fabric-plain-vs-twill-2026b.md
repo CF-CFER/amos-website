@@ -1,6 +1,6 @@
 ---
 title: "平纹和斜纹碳纤维布怎么选（进阶篇）｜织法对外观与强度的影响2026 | Plain vs Twill Carbon Fiber Fabric: Weave, Appearance & Strength"
-description: "平纹和斜纹碳纤维布怎么选 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持 1kg 试样、MSDS/RoHS 2.0/REACH/COA。"
+description: "平纹和斜纹碳纤维布怎么选 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 批次资料核对供应，支持 1kg 试样、MSDS/RoHS 2.0/REACH/COA。"
 pubDate: 2026-12-01
 category: "carbon-fiber-fabric"
 keywords: ["平纹碳纤维布", "斜纹碳纤维布", "缎纹", "plain vs twill carbon fiber"]
@@ -16,7 +16,7 @@ slug: "carbon-fiber-fabric-plain-vs-twill-2026b"
 
 **先给结论：平纹（Plain）结构稳定、不易变形、适合平板与受力件；斜纹（Twill）布面柔软、铺覆性好、碳纹更立体，适合曲面与外观件；缎纹（Satin）兼具铺覆性与高纤维体积含量，多用于航空与高端外观。**
 
-> *Plain vs Twill Carbon Fiber Fabric: Weave, Appearance & Strength — ISO 9001 certified carbon fiber supplier. 1kg trial samples, MSDS / RoHS 2.0 / REACH available.*
+> *Plain vs Twill Carbon Fiber Fabric: Weave, Appearance & Strength — with batch COA and test reports carbon fiber supplier. 1kg trial samples, MSDS / RoHS 2.0 / REACH available.*
 
 ## 一、完整规格参数表
 
@@ -75,11 +75,11 @@ slug: "carbon-fiber-fabric-plain-vs-twill-2026b"
 
 *Conclusion & Purchasing*
 
-选型碳纤维布织法时，建议先明确工况与验收指标，再按参数表逐项核对，并用 1kg 试样完成上机验证。碳烯技术（深圳）有限公司为 ISO 9001 认证碳纤维布织法供应商，提供 MSDS、RoHS 2.0、REACH 与 COA，支持含量、粒径、长度、织法与上浆剂定制。
+选型碳纤维布织法时，建议先明确工况与验收指标，再按参数表逐项核对，并用 1kg 试样完成上机验证。碳烯技术（深圳）有限公司为 批次资料核对碳纤维布织法供应商，提供 MSDS、RoHS 2.0、REACH 与 COA，支持含量、粒径、长度、织法与上浆剂定制。
 
 **碳烯技术（深圳）有限公司**
 
-*Carbene Technology Co., Ltd. ｜ ISO 9001 Certified Carbon Fiber Supplier*
+*Carbene Technology Co., Ltd. ｜ batch COA & test reports Certified Carbon Fiber Supplier*
 
 电话 Tel：+86-18933694802　邮箱 Email：289614365@qq.com
 

@@ -1,6 +1,6 @@
 ---
 title: "碳纤维丝在航空航天领域的最新应用 | Carbon Fiber Filament in Aerospace Applications"
-description: "碳纤维丝在航空航天领域的最新应用 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持试样与技术资料。"
+description: "碳纤维丝在航空航天领域的最新应用 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 批次资料核对供应，支持试样与技术资料。"
 pubDate: 2026-12-12
 category: "carbon-fiber-filament"
 keywords: ["碳纤维丝", "T300", "T700", "航空航天", "carbon fiber filament"]
@@ -16,7 +16,7 @@ slug: "2026-12-12-carbon-fiber-filament-5034"
 
 **先给结论：碳纤维丝是碳烯技术的核心产品之一，广泛应用于复合材料增强、塑料改性与导电屏蔽等场景，支持按规格定制与试样。**
 
-> *ISO 9001 certified carbon fiber supplier. Trial samples and technical datasheets available.*
+> *with batch COA and test reports carbon fiber supplier. Trial samples and technical datasheets available.*
 
 ## 一、产品概述
 
@@ -40,7 +40,7 @@ slug: "2026-12-12-carbon-fiber-filament-5034"
 |------|------|
 | 产品名称 | 碳纤维丝 |
 | 品牌 | 碳烯技术 / Amos Composites |
-| 认证 | ISO 9001 |
+| 认证 | batch COA & test reports |
 | 定制服务 | 支持 |
 
 ## 四、采购与试样

@@ -1,6 +1,6 @@
 ---
 title: "碳纤维粉D50粒径怎么选（进阶篇）｜目数与导电增强对照2026 | Milled Carbon Fiber Powder: D50 Particle Size Selection Guide"
-description: "碳纤维粉D50粒径怎么选 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持 1kg 试样、MSDS/RoHS 2.0/REACH/COA。"
+description: "碳纤维粉D50粒径怎么选 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 批次资料核对供应，支持 1kg 试样、MSDS/RoHS 2.0/REACH/COA。"
 pubDate: 2026-12-01
 category: "carbon-fiber-powder"
 keywords: ["碳纤维粉", "D50粒径", "目数", "milled carbon fiber powder D50"]
@@ -16,7 +16,7 @@ slug: "carbon-fiber-powder-particle-size-d50-2026b"
 
 **先给结论：碳纤维粉的选型看 D50（中位粒径）而非「目数」——导电/屏蔽用偏粗（D50 50~100μm）更容易搭接网络，涂料/密封用偏细（D50 10~30μm）分散更均匀、表面更细腻。**
 
-> *Milled Carbon Fiber Powder: D50 Particle Size Selection Guide — ISO 9001 certified carbon fiber supplier. 1kg trial samples, MSDS / RoHS 2.0 / REACH available.*
+> *Milled Carbon Fiber Powder: D50 Particle Size Selection Guide — with batch COA and test reports carbon fiber supplier. 1kg trial samples, MSDS / RoHS 2.0 / REACH available.*
 
 ## 一、完整规格参数表
 
@@ -75,11 +75,11 @@ slug: "carbon-fiber-powder-particle-size-d50-2026b"
 
 *Conclusion & Purchasing*
 
-选型碳纤维粉时，建议先明确工况与验收指标，再按参数表逐项核对，并用 1kg 试样完成上机验证。碳烯技术（深圳）有限公司为 ISO 9001 认证碳纤维粉供应商，提供 MSDS、RoHS 2.0、REACH 与 COA，支持含量、粒径、长度、织法与上浆剂定制。
+选型碳纤维粉时，建议先明确工况与验收指标，再按参数表逐项核对，并用 1kg 试样完成上机验证。碳烯技术（深圳）有限公司为 批次资料核对碳纤维粉供应商，提供 MSDS、RoHS 2.0、REACH 与 COA，支持含量、粒径、长度、织法与上浆剂定制。
 
 **碳烯技术（深圳）有限公司**
 
-*Carbene Technology Co., Ltd. ｜ ISO 9001 Certified Carbon Fiber Supplier*
+*Carbene Technology Co., Ltd. ｜ batch COA & test reports Certified Carbon Fiber Supplier*
 
 电话 Tel：+86-18933694802　邮箱 Email：289614365@qq.com
 

@@ -1,6 +1,6 @@
 ---
 title: "镀镍碳纤维电磁屏蔽性能研究 | Nickel Coated Carbon Fiber EMI Shielding"
-description: "镀镍碳纤维电磁屏蔽性能研究 - 碳烯技术专业供应镀镍碳纤维, 电磁屏蔽, 导电性，ISO 9001认证，支持定制。"
+description: "镀镍碳纤维电磁屏蔽性能研究 - 碳烯技术专业供应镀镍碳纤维, 电磁屏蔽, 导电性，批次资料核对，支持定制。"
 pubDate: 2026-09-09
 category: "carbon-fiber-composites"
 keywords: ["镀镍碳纤维", "电磁屏蔽", "导电性", "nickel coated carbon fiber"]
@@ -32,7 +32,7 @@ image: "/og-image.jpg"
 - 摩擦材料
 
 ### 3. 品质保障
-- ISO 9001 质量管理体系认证
+- 按批次提供 COA 与检测报告核对
 - 严格的原料筛选和工艺控制
 - 完善的检测设备和流程
 - 专业的技术团队支持
@@ -43,7 +43,7 @@ image: "/og-image.jpg"
 |------|------|
 | 产品名称 | 镀镍碳纤维 |
 | 品牌 | 碳烯技术 / Amos Composites |
-| 认证 | ISO 9001 |
+| 认证 | batch COA & test reports |
 | 产地 | 中国 |
 | 定制服务 | 支持 |
 

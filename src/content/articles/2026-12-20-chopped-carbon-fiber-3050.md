@@ -1,6 +1,6 @@
 ---
 title: "短切碳纤维在塑料改性中的优势分析 | Chopped Carbon Fiber for Plastic Modification"
-description: "短切碳纤维在塑料改性中的优势分析 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持试样与技术资料。"
+description: "短切碳纤维在塑料改性中的优势分析 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 批次资料核对供应，支持试样与技术资料。"
 pubDate: 2026-12-20
 category: "chopped-carbon-fiber"
 keywords: ["短切碳纤维", "塑料改性", "增强材料", "chopped carbon fiber"]

@@ -1,6 +1,6 @@
 ---
 title: "东丽T300碳纤维丝技术参数解析 | Toray T300 Carbon Fiber Specifications"
-description: "东丽T300碳纤维丝技术参数解析 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持试样与技术资料。"
+description: "东丽T300碳纤维丝技术参数解析 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 批次资料核对供应，支持试样与技术资料。"
 pubDate: 2026-12-19
 category: "carbon-fiber-filament"
 keywords: ["东丽T300", "碳纤维丝", "技术参数", "Toray T300"]

@@ -1,6 +1,6 @@
 ---
 title: "中复神鹰SYT45替代东丽T700｜国产碳纤维丝选型对照2026 | SYT45 as a Domestic Alternative to Toray T700: Comparison & Sourcing"
-description: "中复神鹰SYT45替代东丽T700 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持 1kg 试样、MSDS/RoHS 2.0/REACH/COA。"
+description: "中复神鹰SYT45替代东丽T700 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 批次资料核对供应，支持 1kg 试样、MSDS/RoHS 2.0/REACH/COA。"
 pubDate: 2026-12-01
 category: "carbon-fiber-filament"
 keywords: ["中复神鹰SYT45", "SYT45替代T700", "国产碳纤维丝", "SYT45 vs T700"]
@@ -16,7 +16,7 @@ slug: "syt45-domestic-alternative-toray-t700"
 
 **先给结论：中复神鹰 SYT45 属于 T700 级高强度碳纤维（拉伸强度约 4500~4900MPa、模量约 230~240GPa），在多数工业结构件上可作为东丽 T700SC 的国产替代，但上浆剂体系、批次一致性与工艺窗口需要重新验证。**
 
-> *SYT45 as a Domestic Alternative to Toray T700: Comparison & Sourcing — ISO 9001 certified carbon fiber supplier. 1kg trial samples, MSDS / RoHS 2.0 / REACH available.*
+> *SYT45 as a Domestic Alternative to Toray T700: Comparison & Sourcing — with batch COA and test reports carbon fiber supplier. 1kg trial samples, MSDS / RoHS 2.0 / REACH available.*
 
 ## 一、完整规格参数表
 
@@ -76,11 +76,11 @@ slug: "syt45-domestic-alternative-toray-t700"
 
 *Conclusion & Purchasing*
 
-选型中复神鹰SYT45碳纤维丝时，建议先明确工况与验收指标，再按参数表逐项核对，并用 1kg 试样完成上机验证。碳烯技术（深圳）有限公司为 ISO 9001 认证中复神鹰SYT45碳纤维丝供应商，提供 MSDS、RoHS 2.0、REACH 与 COA，支持含量、粒径、长度、织法与上浆剂定制。
+选型中复神鹰SYT45碳纤维丝时，建议先明确工况与验收指标，再按参数表逐项核对，并用 1kg 试样完成上机验证。碳烯技术（深圳）有限公司为 批次资料核对中复神鹰SYT45碳纤维丝供应商，提供 MSDS、RoHS 2.0、REACH 与 COA，支持含量、粒径、长度、织法与上浆剂定制。
 
 **碳烯技术（深圳）有限公司**
 
-*Carbene Technology Co., Ltd. ｜ ISO 9001 Certified Carbon Fiber Supplier*
+*Carbene Technology Co., Ltd. ｜ batch COA & test reports Certified Carbon Fiber Supplier*
 
 电话 Tel：+86-18933694802　邮箱 Email：289614365@qq.com
 

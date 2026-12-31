@@ -1,6 +1,6 @@
 ---
 title: "PAN基与沥青基碳纤维对比 | PAN vs Pitch Based Carbon Fiber"
-description: "PAN基与沥青基碳纤维对比 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持试样与技术资料。"
+description: "PAN基与沥青基碳纤维对比 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 批次资料核对供应，支持试样与技术资料。"
 pubDate: 2026-12-18
 category: "carbon-fiber-filament"
 keywords: ["PAN基", "沥青基", "碳纤维", "对比"]

@@ -1,6 +1,6 @@
 ---
 title: "碳纤维粉导电涂料应用详解 | Carbon Fiber Powder in Conductive Coatings"
-description: "碳纤维粉导电涂料应用详解 - 碳烯技术专业供应碳纤维粉, 导电涂料, 电磁屏蔽，ISO 9001认证，支持定制。"
+description: "碳纤维粉导电涂料应用详解 - 碳烯技术专业供应碳纤维粉, 导电涂料, 电磁屏蔽，批次资料核对，支持定制。"
 pubDate: 2026-09-13
 category: "carbon-fiber-powder"
 keywords: ["碳纤维粉", "导电涂料", "电磁屏蔽", "carbon fiber powder"]
@@ -32,7 +32,7 @@ image: "/og-image.jpg"
 - 摩擦材料
 
 ### 3. 品质保障
-- ISO 9001 质量管理体系认证
+- 按批次提供 COA 与检测报告核对
 - 严格的原料筛选和工艺控制
 - 完善的检测设备和流程
 - 专业的技术团队支持
@@ -43,7 +43,7 @@ image: "/og-image.jpg"
 |------|------|
 | 产品名称 | 碳纤维粉 |
 | 品牌 | 碳烯技术 / Amos Composites |
-| 认证 | ISO 9001 |
+| 认证 | batch COA & test reports |
 | 产地 | 中国 |
 | 定制服务 | 支持 |
 

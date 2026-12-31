@@ -1,6 +1,6 @@
 ---
 title: "集束性碳纤维是什么｜集束性对分散与性能的影响2026 | Carbon Fiber Bundle Integrity: Sizing, Dispersion & Performance"
-description: "集束性碳纤维是什么 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持 1kg 试样、MSDS/RoHS 2.0/REACH/COA。"
+description: "集束性碳纤维是什么 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 批次资料核对供应，支持 1kg 试样、MSDS/RoHS 2.0/REACH/COA。"
 pubDate: 2026-12-01
 category: "plastic-modified-carbon"
 keywords: ["集束性碳纤维", "碳纤维集束性", "上浆剂", "carbon fiber sizing bundle integrity"]
@@ -16,7 +16,7 @@ slug: "carbon-fiber-sizing-bundle-integrity"
 
 **先给结论：集束性碳纤维指单丝经上浆剂粘结后保持成束、不散毛、不开纤的能力，它决定短切与混炼时纤维是「成束均匀分散」还是「散发成毛团」，直接影响改性料的力学性能一致性和外观。**
 
-> *Carbon Fiber Bundle Integrity: Sizing, Dispersion & Performance — ISO 9001 certified carbon fiber supplier. 1kg trial samples, MSDS / RoHS 2.0 / REACH available.*
+> *Carbon Fiber Bundle Integrity: Sizing, Dispersion & Performance — with batch COA and test reports carbon fiber supplier. 1kg trial samples, MSDS / RoHS 2.0 / REACH available.*
 
 ## 一、完整规格参数表
 
@@ -75,11 +75,11 @@ slug: "carbon-fiber-sizing-bundle-integrity"
 
 *Conclusion & Purchasing*
 
-选型集束性碳纤维时，建议先明确工况与验收指标，再按参数表逐项核对，并用 1kg 试样完成上机验证。碳烯技术（深圳）有限公司为 ISO 9001 认证集束性碳纤维供应商，提供 MSDS、RoHS 2.0、REACH 与 COA，支持含量、粒径、长度、织法与上浆剂定制。
+选型集束性碳纤维时，建议先明确工况与验收指标，再按参数表逐项核对，并用 1kg 试样完成上机验证。碳烯技术（深圳）有限公司为 批次资料核对集束性碳纤维供应商，提供 MSDS、RoHS 2.0、REACH 与 COA，支持含量、粒径、长度、织法与上浆剂定制。
 
 **碳烯技术（深圳）有限公司**
 
-*Carbene Technology Co., Ltd. ｜ ISO 9001 Certified Carbon Fiber Supplier*
+*Carbene Technology Co., Ltd. ｜ batch COA & test reports Certified Carbon Fiber Supplier*
 
 电话 Tel：+86-18933694802　邮箱 Email：289614365@qq.com
 

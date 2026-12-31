@@ -1,6 +1,6 @@
 ---
 title: "碳纤维粉导电添加量｜渗流阈值与表面电阻对照2026 | Conductive Carbon Powder Loading: Percolation Threshold & Surface Resistivity"
-description: "碳纤维粉导电添加量 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持 1kg 试样、MSDS/RoHS 2.0/REACH/COA。"
+description: "碳纤维粉导电添加量 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 批次资料核对供应，支持 1kg 试样、MSDS/RoHS 2.0/REACH/COA。"
 pubDate: 2026-12-01
 category: "carbon-fiber-powder"
 keywords: ["导电碳纤维粉", "渗流阈值", "防静电", "conductive carbon fiber powder"]
@@ -16,7 +16,7 @@ slug: "carbon-fiber-powder-conductive-percolation"
 
 **先给结论：导电碳纤维粉的添加量不是线性关系，而是存在「渗流阈值」——低于阈值几乎不导电，跨过阈值表面电阻会断崖式下降 3~6 个数量级，通常落在 3~10%（视 D50 与长径比）。**
 
-> *Conductive Carbon Powder Loading: Percolation Threshold & Surface Resistivity — ISO 9001 certified carbon fiber supplier. 1kg trial samples, MSDS / RoHS 2.0 / REACH available.*
+> *Conductive Carbon Powder Loading: Percolation Threshold & Surface Resistivity — with batch COA and test reports carbon fiber supplier. 1kg trial samples, MSDS / RoHS 2.0 / REACH available.*
 
 ## 一、完整规格参数表
 
@@ -75,11 +75,11 @@ slug: "carbon-fiber-powder-conductive-percolation"
 
 *Conclusion & Purchasing*
 
-选型导电碳纤维粉时，建议先明确工况与验收指标，再按参数表逐项核对，并用 1kg 试样完成上机验证。碳烯技术（深圳）有限公司为 ISO 9001 认证导电碳纤维粉供应商，提供 MSDS、RoHS 2.0、REACH 与 COA，支持含量、粒径、长度、织法与上浆剂定制。
+选型导电碳纤维粉时，建议先明确工况与验收指标，再按参数表逐项核对，并用 1kg 试样完成上机验证。碳烯技术（深圳）有限公司为 批次资料核对导电碳纤维粉供应商，提供 MSDS、RoHS 2.0、REACH 与 COA，支持含量、粒径、长度、织法与上浆剂定制。
 
 **碳烯技术（深圳）有限公司**
 
-*Carbene Technology Co., Ltd. ｜ ISO 9001 Certified Carbon Fiber Supplier*
+*Carbene Technology Co., Ltd. ｜ batch COA & test reports Certified Carbon Fiber Supplier*
 
 电话 Tel：+86-18933694802　邮箱 Email：289614365@qq.com
 

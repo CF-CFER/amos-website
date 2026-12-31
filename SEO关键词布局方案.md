@@ -118,7 +118,7 @@
 <title>碳纤维厂家_碳纤维丝_短切碳纤维_碳纤维粉-碳烯技术(Amos Composites)</title>
 
 <!-- Meta Description -->
-<meta name="description" content="碳烯技术是ISO 9001认证碳纤维厂家，专业生产碳纤维丝、短切碳纤维、碳纤维粉、碳纤维布、镀镍碳纤维。支持PA/PP/PEEK等塑料改性定制。10年行业经验，18人团队。"/>
+<meta name="description" content="碳烯技术是批次资料核对碳纤维厂家，专业生产碳纤维丝、短切碳纤维、碳纤维粉、碳纤维布、镀镍碳纤维。支持PA/PP/PEEK等塑料改性定制。10年行业经验，18人团队。"/>
 
 <!-- Keywords -->
 <meta name="keywords" content="碳纤维厂家,碳纤维供应商,碳纤维材料,碳纤维丝,短切碳纤维,碳纤维粉,碳纤维布,镀镍碳纤维,carbon fiber manufacturer"/>
@@ -183,10 +183,10 @@
 
 ```html
 <!-- Title -->
-<title>关于碳烯_碳纤维材料厂家_ISO9001认证-碳烯技术(Amos Composites)</title>
+<title>关于碳烯_碳纤维材料厂家_批次资料核对-碳烯技术(Amos Composites)</title>
 
 <!-- Meta Description -->
-<meta name="description" content="了解碳烯技术(Amos Composites)：成立于2015年，ISO 9001认证碳纤维厂家，18人团队，4套研发设备。专注碳纤维丝、短切碳纤维、碳纤维粉、碳纤维布生产。"/>
+<meta name="description" content="了解碳烯技术(Amos Composites)：成立于2015年，批次资料核对碳纤维厂家，18人团队，4套研发设备。专注碳纤维丝、短切碳纤维、碳纤维粉、碳纤维布生产。"/>
 
 <!-- Keywords -->
 <meta name="keywords" content="碳纤维厂家,碳纤维公司,碳纤维材料厂家,碳烯技术,Amos Composites,about carbon fiber"/>

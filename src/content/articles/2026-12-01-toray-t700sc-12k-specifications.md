@@ -1,6 +1,6 @@
 ---
 title: "东丽T700SC-12K碳纤维丝规格｜参数与选型对照2026 | Toray T700SC-12K Carbon Fiber: Full Specifications & Selection"
-description: "东丽T700SC-12K碳纤维丝规格 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持 1kg 试样、MSDS/RoHS 2.0/REACH/COA。"
+description: "东丽T700SC-12K碳纤维丝规格 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 批次资料核对供应，支持 1kg 试样、MSDS/RoHS 2.0/REACH/COA。"
 pubDate: 2026-12-01
 category: "carbon-fiber-filament"
 keywords: ["东丽T700SC", "T700SC-12K", "东丽碳纤维丝", "Toray T700SC 12K"]
@@ -16,7 +16,7 @@ slug: "toray-t700sc-12k-specifications"
 
 **先给结论：东丽 T700SC-12K 是高强度中模量 PAN 基碳纤维丝，拉伸强度约 4900MPa、拉伸模量约 230GPa、线密度 800tex（12K），是工业与民用高性能结构件最常用的「性价比主力」型号。**
 
-> *Toray T700SC-12K Carbon Fiber: Full Specifications & Selection — ISO 9001 certified carbon fiber supplier. 1kg trial samples, MSDS / RoHS 2.0 / REACH available.*
+> *Toray T700SC-12K Carbon Fiber: Full Specifications & Selection — with batch COA and test reports carbon fiber supplier. 1kg trial samples, MSDS / RoHS 2.0 / REACH available.*
 
 ## 一、完整规格参数表
 
@@ -77,11 +77,11 @@ tex = 每 1000 米的克数，800tex 即 0.8 g/m，可据此估算铺层克重�
 
 *Conclusion & Purchasing*
 
-选型东丽T700SC-12K碳纤维丝时，建议先明确工况与验收指标，再按参数表逐项核对，并用 1kg 试样完成上机验证。碳烯技术（深圳）有限公司为 ISO 9001 认证东丽T700SC-12K碳纤维丝供应商，提供 MSDS、RoHS 2.0、REACH 与 COA，支持含量、粒径、长度、织法与上浆剂定制。
+选型东丽T700SC-12K碳纤维丝时，建议先明确工况与验收指标，再按参数表逐项核对，并用 1kg 试样完成上机验证。碳烯技术（深圳）有限公司为 批次资料核对东丽T700SC-12K碳纤维丝供应商，提供 MSDS、RoHS 2.0、REACH 与 COA，支持含量、粒径、长度、织法与上浆剂定制。
 
 **碳烯技术（深圳）有限公司**
 
-*Carbene Technology Co., Ltd. ｜ ISO 9001 Certified Carbon Fiber Supplier*
+*Carbene Technology Co., Ltd. ｜ batch COA & test reports Certified Carbon Fiber Supplier*
 
 电话 Tel：+86-18933694802　邮箱 Email：289614365@qq.com
 

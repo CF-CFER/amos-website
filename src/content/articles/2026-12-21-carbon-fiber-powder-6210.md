@@ -1,6 +1,6 @@
 ---
 title: "碳纤维粉在摩擦材料中的应用 | Carbon Fiber Powder in Brake Materials"
-description: "碳纤维粉在摩擦材料中的应用 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持试样与技术资料。"
+description: "碳纤维粉在摩擦材料中的应用 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 批次资料核对供应，支持试样与技术资料。"
 pubDate: 2026-12-21
 category: "carbon-fiber-powder"
 keywords: ["碳纤维粉", "摩擦材料", "刹车片", "brake materials"]

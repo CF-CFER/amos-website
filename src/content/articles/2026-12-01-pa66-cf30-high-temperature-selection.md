@@ -1,6 +1,6 @@
 ---
 title: "PA66-CF30高温工况选型｜碳纤维增强尼龙参数与供应商2026 | PA66-CF30 for High-Temperature Applications: Specs & Sourcing"
-description: "PA66-CF30高温工况选型 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持 1kg 试样、MSDS/RoHS 2.0/REACH/COA。"
+description: "PA66-CF30高温工况选型 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 批次资料核对供应，支持 1kg 试样、MSDS/RoHS 2.0/REACH/COA。"
 pubDate: 2026-12-01
 category: "plastic-modified-carbon"
 keywords: ["PA66 CF30", "碳纤维增强尼龙66", "高温尼龙改性", "PA66 carbon fiber compound"]
@@ -16,7 +16,7 @@ slug: "pa66-cf30-high-temperature-selection"
 
 **先给结论：PA66-CF30 是高温、耐水解、尺寸稳定要求同时存在时的首选方案，长期工作温度可达 150℃ 级别，热变形温度（1.8MPa）通常在 240℃ 以上，比未增强 PA66 提升一倍以上。**
 
-> *PA66-CF30 for High-Temperature Applications: Specs & Sourcing — ISO 9001 certified carbon fiber supplier. 1kg trial samples, MSDS / RoHS 2.0 / REACH available.*
+> *PA66-CF30 for High-Temperature Applications: Specs & Sourcing — with batch COA and test reports carbon fiber supplier. 1kg trial samples, MSDS / RoHS 2.0 / REACH available.*
 
 ## 一、完整规格参数表
 
@@ -75,11 +75,11 @@ PA66 加工窗口窄，料温建议 280~300℃，模温 80~120℃，射出压力
 
 *Conclusion & Purchasing*
 
-选型PA66-CF30碳纤维增强尼龙时，建议先明确工况与验收指标，再按参数表逐项核对，并用 1kg 试样完成上机验证。碳烯技术（深圳）有限公司为 ISO 9001 认证PA66-CF30碳纤维增强尼龙供应商，提供 MSDS、RoHS 2.0、REACH 与 COA，支持含量、粒径、长度、织法与上浆剂定制。
+选型PA66-CF30碳纤维增强尼龙时，建议先明确工况与验收指标，再按参数表逐项核对，并用 1kg 试样完成上机验证。碳烯技术（深圳）有限公司为 批次资料核对PA66-CF30碳纤维增强尼龙供应商，提供 MSDS、RoHS 2.0、REACH 与 COA，支持含量、粒径、长度、织法与上浆剂定制。
 
 **碳烯技术（深圳）有限公司**
 
-*Carbene Technology Co., Ltd. ｜ ISO 9001 Certified Carbon Fiber Supplier*
+*Carbene Technology Co., Ltd. ｜ batch COA & test reports Certified Carbon Fiber Supplier*
 
 电话 Tel：+86-18933694802　邮箱 Email：289614365@qq.com
 

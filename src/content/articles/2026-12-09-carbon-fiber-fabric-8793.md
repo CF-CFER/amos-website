@@ -1,6 +1,6 @@
 ---
 title: "碳纤维布复合材料加固技术 | Carbon Fiber Fabric Reinforcement Technology"
-description: "碳纤维布复合材料加固技术 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 ISO 9001 认证供应，支持试样与技术资料。"
+description: "碳纤维布复合材料加固技术 — 完整规格参数、选型对照、常见问题与采购要点。碳烯技术（深圳）有限公司 批次资料核对供应，支持试样与技术资料。"
 pubDate: 2026-12-09
 category: "carbon-fiber-fabric"
 keywords: ["碳纤维布", "结构加固", "复合材料", "carbon fiber fabric"]
